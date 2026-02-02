@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+
+# Java build outputs
+target/
+build/
+dist/
+out/
+bin/
+*.class
+*.jar
+*.war
+
+# Eclipse
+.metadata/
+.settings/
+.project
+.classpath
+
+# NetBeans
+nbproject/private/
+nbbuild/
+*.nb-gradle/
+
+# Logs
+*.log
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Tomcat / server runtime
+webapps/
+work/
+logs/
+temp/
+
