@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core"
+      xmlns:p="http://primefaces.org/ui">
+
+    <!-- =========================================================
+         HEAD
+    ========================================================= -->
+    <h:head>
+        <title>Vista Ficha Completa</title>
+    </h:head>
+
+    <!-- =========================================================
+         BODY
+    ========================================================= -->
+    <h:body>
+
+        <!-- =====================================================
+             METADATA: recibe idFicha y ejecuta cargar() al entrar
+        ====================================================== -->
+        <f:metadata>
+            <f:viewParam name="idFicha" value="#{vistaFichaCompletaController.idFicha}" />
+            <f:viewAction action="#{vistaFichaCompletaController.cargar}" />
+        </f:metadata>
+
+        <!-- =====================================================
+             MENSAJE DE ERROR (si algo falla o no llega el parámetro)
+        ====================================================== -->
+        <h:panelGroup rendered="#{not empty vistaFichaCompletaController.mensaje}">
+            <h:outputText value="#{vistaFichaCompletaController.mensaje}"
+                          style="color:red;font-weight:bold;" />
+        </h:panelGroup>
+
+        <!-- =====================================================
+             CONTENIDO PRINCIPAL (solo si cargó correctamente)
+        ====================================================== -->
+        <h:panelGroup rendered="#{vistaFichaCompletaController.cargado}">
+
+            <!-- =================================================
+                 SECCIÓN 1: FICHA DE REGISTRO (NO muestra el ID real)
+            ================================================== -->
+            <p:panel header="Ficha de Registro">
+                <h:panelGrid columns="2" cellpadding="8" columnClasses="label,value">
+
+                    <!-- Número de ficha (NO id) -->
+                    <h:outputText value="Número de ficha:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.fichaNumero}" />
+
+                    <!-- Fechas principales -->
+                    <h:outputText value="Fecha de inicio:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.fechaInicio}">
+                        <f:convertDateTime pattern="dd/MM/yyyy" />
+                    </h:outputText>
+
+                    <h:outputText value="Fecha prevista de conclusión:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.fechaPrevistaConclusion}">
+                        <f:convertDateTime pattern="dd/MM/yyyy" />
+                    </h:outputText>
+
+                    <!-- Prolongaciones agrupadas -->
+                    <h:outputText value="Prolongaciones de ayuda:" />
+                    <h:panelGroup layout="block">
+
+                        <h:outputText value="1: " />
+                        <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.prolongacionesAyuda1}">
+                            <f:convertDateTime pattern="dd/MM/yyyy" />
+                        </h:outputText>
+                        <br/>
+
+                        <h:outputText value="2: " />
+                        <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.prolongacionesAyuda2}">
+                            <f:convertDateTime pattern="dd/MM/yyyy" />
+                        </h:outputText>
+                        <br/>
+
+                        <h:outputText value="3: " />
+                        <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.prolongacionesAyuda3}">
+                            <f:convertDateTime pattern="dd/MM/yyyy" />
+                        </h:outputText>
+                        <br/>
+
+                        <h:outputText value="4: " />
+                        <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.prolongacionesAyuda4}">
+                            <f:convertDateTime pattern="dd/MM/yyyy" />
+                        </h:outputText>
+                        <br/>
+
+                        <h:outputText value="5: " />
+                        <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.prolongacionesAyuda5}">
+                            <f:convertDateTime pattern="dd/MM/yyyy" />
+                        </h:outputText>
+
+                    </h:panelGroup>
+
+                    <!-- Contacto -->
+                    <h:outputText value="Dirección:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.direccion}" />
+
+                    <h:outputText value="Teléfono 1:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.telefono1}" />
+
+                    <h:outputText value="Teléfono 2:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.telefono2}" />
+
+                    <h:outputText value="Teléfono 3:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.telefono3}" />
+
+                    <!-- Otros -->
+                    <h:outputText value="Entrevistador:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.nombreEntrevistador}" />
+
+                    <h:outputText value="Observaciones:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.fichaRegistro.observaciones}" />
+
+                </h:panelGrid>
+            </p:panel>
+
+            <br/>
+
+            <!-- =================================================
+         SECCIÓN: SOLICITANTE (TODOS LOS CAMPOS)
+    ================================================== -->
+            <p:panel header="Solicitante">
+                <h:panelGrid columns="2" cellpadding="8" columnClasses="label,value">
+
+                    <!-- Identificación -->
+                    <h:outputText value="Identificación:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.identificacion}" />
+
+                    <!-- Nombre completo -->
+                    <h:outputText value="Nombre completo:" />
+                    <h:outputText
+                        value="#{vistaFichaCompletaController.solicitante.nombre1}
+                        #{vistaFichaCompletaController.solicitante.nombre2}
+                        #{vistaFichaCompletaController.solicitante.apellido1}
+                        #{vistaFichaCompletaController.solicitante.apellido2}" />
+
+                    <!-- Teléfonos -->
+                    <h:outputText value="Teléfono 1:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.telefono1}" />
+
+                    <h:outputText value="Teléfono 2:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.telefono2}" />
+
+                    <h:outputText value="Teléfono 3:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.telefono3}" />
+
+                    <!-- Dirección -->
+                    <h:outputText value="Dirección:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.direccion}" />
+
+                    <!-- Datos personales -->
+                    <h:outputText value="Sexo:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.sexo}" />
+
+                    <h:outputText value="Edad:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.edad}" />
+
+                    <h:outputText value="Relación:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.relacion}" />
+
+                    <h:outputText value="Jefatura:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.jefatura}" />
+
+                    <!-- Situación social -->
+                    <h:outputText value="País:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.pais}" />
+
+                    <h:outputText value="Migración:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.migracion}" />
+
+                    <h:outputText value="Educación:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.eduacion}" />
+
+                    <h:outputText value="Salud:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.salud}" />
+
+                    <h:outputText value="Seguro:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.seguro}" />
+
+                    <!-- Trabajo e ingresos -->
+                    <h:outputText value="Ocupación / Pensión:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.ocupacionPension}" />
+
+                    <h:outputText value="Trabaja:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.trabaja}" />
+
+                    <h:outputText value="Ingreso mensual:" />
+                    <h:outputText value="#{vistaFichaCompletaController.solicitante.ingresoMensual}" />
+
+                </h:panelGrid>
+            </p:panel>
+
+
+            <br/>
+
+            <!-- =================================================
+                 SECCIÓN 3: FAMILIARES (TODOS LOS CAMPOS)
+            ================================================== -->
+            <p:panel header="Familiares">
+                <p:dataTable value="#{vistaFichaCompletaController.familiares}"
+                             var="fam"
+                             emptyMessage="No hay familiares registrados"
+                             paginator="true"
+                             rows="10"
+                             scrollable="true"
+                             scrollWidth="100%">
+
+                    <p:column headerText="ID">
+                        <h:outputText value="#{fam.id}" />
+                    </p:column>
+
+                    <p:column headerText="Identificación">
+                        <h:outputText value="#{fam.identificacion}" />
+                    </p:column>
+
+                    <p:column headerText="Nombre completo">
+                        <h:outputText value="#{fam.nombre1} #{fam.nombre2} #{fam.apellido1} #{fam.apellido2}" />
+                    </p:column>
+
+                    <p:column headerText="Teléfono 1">
+                        <h:outputText value="#{fam.telefono1}" />
+                    </p:column>
+
+                    <p:column headerText="Teléfono 2">
+                        <h:outputText value="#{fam.telefono2}" />
+                    </p:column>
+
+                    <p:column headerText="Teléfono 3">
+                        <h:outputText value="#{fam.telefono3}" />
+                    </p:column>
+
+                    <p:column headerText="Sexo">
+                        <h:outputText value="#{fam.sexo}" />
+                    </p:column>
+
+                    <p:column headerText="Jefatura">
+                        <h:outputText value="#{fam.jefatura}" />
+                    </p:column>
+
+                    <p:column headerText="Relación">
+                        <h:outputText value="#{fam.relacion}" />
+                    </p:column>
+
+                    <p:column headerText="Edad">
+                        <h:outputText value="#{fam.edad}" />
+                    </p:column>
+
+                    <p:column headerText="País">
+                        <h:outputText value="#{fam.pais}" />
+                    </p:column>
+
+                    <p:column headerText="Migración">
+                        <h:outputText value="#{fam.migracion}" />
+                    </p:column>
+
+                    <p:column headerText="Educación">
+                        <h:outputText value="#{fam.eduacion}" />
+                    </p:column>
+
+                    <p:column headerText="Salud">
+                        <h:outputText value="#{fam.salud}" />
+                    </p:column>
+
+                    <p:column headerText="Seguro">
+                        <h:outputText value="#{fam.seguro}" />
+                    </p:column>
+
+                    <p:column headerText="Ocupación / Pensión">
+                        <h:outputText value="#{fam.ocupacionPension}" />
+                    </p:column>
+
+                    <p:column headerText="Trabaja">
+                        <h:outputText value="#{fam.trabaja}" />
+                    </p:column>
+
+                    <p:column headerText="Ingreso mensual">
+                        <h:outputText value="#{fam.ingresoMensual}" />
+                    </p:column>
+
+                </p:dataTable>
+            </p:panel>
+
+            <br/>
+
+            <!-- =================================================
+                 SECCIÓN 4: VIVIENDA
+            ================================================== -->
+            <p:panel header="Vivienda" rendered="#{not empty vistaFichaCompletaController.vivienda}">
+                <h:panelGrid columns="2" cellpadding="6">
+                    <h:outputText value="Tipo:" />
+                    <h:outputText value="#{vistaFichaCompletaController.vivienda.tipoVivienda}" />
+
+                    <h:outputText value="Tenencia:" />
+                    <h:outputText value="#{vistaFichaCompletaController.vivienda.tenencia}" />
+
+                    <h:outputText value="Condición:" />
+                    <h:outputText value="#{vistaFichaCompletaController.vivienda.condicionVivienda}" />
+                </h:panelGrid>
+            </p:panel>
+
+            <p:panel header="Vivienda" rendered="#{empty vistaFichaCompletaController.vivienda}">
+                <h:outputText value="No hay vivienda registrada para esta ficha." />
+            </p:panel>
+
+            <br/>
+
+            <!-- =================================================
+                 SECCIÓN 5: ASISTENCIAS BRINDADAS (TODOS LOS CAMPOS)
+            ================================================== -->
+            <p:panel header="Ayudas / Asistencias brindadas">
+                <p:dataTable value="#{vistaFichaCompletaController.asistencias}"
+                             var="a"
+                             emptyMessage="No hay ayudas registradas"
+                             paginator="true"
+                             rows="10">
+
+                    <p:column headerText="Tipo">
+                        <h:outputText value="#{a.tipoAsistencia.tipoAsistencia}" />
+                    </p:column>
+
+                    <p:column headerText="Modalidad">
+                        <h:outputText value="#{a.modalidad}" />
+                    </p:column>
+
+                    <p:column headerText="Frecuencia">
+                        <h:outputText value="#{a.frecuencia}" />
+                    </p:column>
+
+                    <p:column headerText="Duración">
+                        <h:outputText value="#{a.duracion}" />
+                    </p:column>
+
+                    <p:column headerText="Valor">
+                        <h:outputText value="#{a.valor}" />
+                    </p:column>
+
+                    <p:column headerText="Comentario">
+                        <h:outputText value="#{a.comentario}" />
+                    </p:column>
+
+                </p:dataTable>
+            </p:panel>
+
+        </h:panelGroup>
+        <!-- ===== FIN CONTENIDO PRINCIPAL ===== -->
+
+    </h:body>
+</html>

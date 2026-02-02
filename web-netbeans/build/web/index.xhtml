@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:p="http://primefaces.org/ui">
+
+    <h:head>
+        <meta charset="UTF-8" />
+        <title>Acceso | Sistema de Inventario Diocesano</title>
+
+        <link rel="stylesheet"
+              href="https://cdn.jsdelivr.net/npm/primeicons@6.0.1/primeicons.css" />
+
+        <style>
+            body.login-page {
+                margin: 0;
+                padding: 0;
+                min-height: 100vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                /* FONDO DE LA BASÍLICA */
+                background-image: url("#{resource['img/Basilica.jpg']}");
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            }
+
+            .login-wrapper {
+                width: 100%;
+                max-width: 960px;
+                padding: 20px;
+            }
+
+            .login-card {
+                border-radius: 18px;
+                padding: 28px;
+                box-shadow: 0 18px 45px rgba(15, 23, 42, 0.35);
+                border-top: 5px solid #c89b3c;
+                display: flex;
+                gap: 28px;
+                background: rgba(255, 255, 255, 0.85);
+            }
+
+            /* columnas izquierda / derecha */
+            .login-left, .login-right {
+                flex: 1;
+            }
+
+            .login-left {
+                border-right: 1px solid #e5e7eb;
+                padding-right: 32px;
+                text-align: center;
+            }
+
+            .login-right {
+                padding-left: 32px;
+            }
+
+            /* lado izquierdo */
+            .welcome-title {
+                font-size: 32px;
+                font-weight: 800;
+                margin: 0 0 8px;
+                color: #1f2933;
+            }
+
+            .welcome-subtitle {
+                margin: 0 0 24px;
+                font-size: 14px;
+                color: #6b7280;
+            }
+
+            .login-logo {
+                display: block;
+                margin: 0 auto 20px;
+                width: 140px;
+                height: auto;
+            }
+
+            .welcome-footer {
+                margin-top: 16px;
+                font-size: 13px;
+                color: #6b7280;
+                text-align: center;
+            }
+
+            .welcome-footer span {
+                color: #c89b3c;
+                font-weight: 600;
+            }
+
+            /* lado derecho */
+            .login-header-title {
+                margin: 0;
+                font-size: 24px;
+                font-weight: 700;
+                color: #1f2933;
+                text-align: center; /* centrado */
+            }
+
+            .login-header-subtitle {
+                margin: 6px 0 22px;
+                font-size: 14px;
+                color: #6b7280;
+                text-align: center; /* centrado */
+            }
+
+            .login-header-subtitle span {
+                color: #c89b3c;
+                font-weight: 600;
+            }
+
+            .login-field {
+                margin-bottom: 16px;
+                text-align: left; /* campos alineados a la izquierda */
+            }
+
+            .login-label {
+                display: block;
+                margin-bottom: 4px;
+                font-size: 13px;
+                color: #4b5563;
+                font-weight: 600;
+            }
+
+            /* botón Ingresar */
+            .login-button.ui-button {
+                width: 70%;
+                display: block;
+                margin: 0 auto;
+                border-radius: 40px;
+                background: #1f3b57 !important;
+                border: none !important;
+                padding: 0.9rem 1rem;
+                font-weight: 600;
+                font-size: 15px;
+                color: #fff !important;
+                text-align: center !important;
+            }
+
+            .login-button .ui-button-text.ui-c {
+                display: flex !important;
+                align-items: center !important;
+                justify-content: center !important;
+                width: 100% !important;
+                text-align: center !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+
+            .login-button.ui-button:hover {
+                background: #254569 !important;
+            }
+
+            /* Texto "o" entre botones */
+            .login-or {
+                text-align: center;
+                margin: 8px 0 12px 0;
+                font-size: 14px;
+                font-weight: 600;
+                color: #4b5563;
+            }
+
+            /* Botón Registrarse */
+            .register-button.ui-button {
+                width: 70%;
+                display: block;
+                margin: 0 auto;
+                border-radius: 40px;
+                background: #c89b3c !important; /* dorado institucional */
+                border: none !important;
+                padding: 0.9rem 1rem;
+                font-weight: 600;
+                font-size: 15px;
+                color: #fff !important;
+                text-align: center !important;
+            }
+
+            .register-button.ui-button:hover {
+                background: #b38632 !important; /* dorado más oscuro al pasar */
+            }
+
+            /* Centrado del texto dentro del botón Registrarse */
+            .register-button .ui-button-text.ui-c {
+                display: flex !important;
+                justify-content: center !important;
+                align-items: center !important;
+                width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+
+            /* Contenedor del input con icono */
+            .field-with-icon {
+                position: relative;
+                width: 100%;
+            }
+
+            /* El input que está dentro del contenedor */
+            .field-with-icon .ui-inputfield {
+                width: 100% !important;
+                padding-left: 40px !important; /* espacio para el icono */
+                box-sizing: border-box;
+            }
+
+            /* Ícono a la izquierda, en negro */
+            .field-with-icon .icon-left {
+                position: absolute;
+                left: 12px;
+                top: 50%;
+                transform: translateY(-50%);
+                font-size: 18px;
+                color: #000000; /* negro */
+                pointer-events: none;
+                z-index: 10;
+            }
+
+            /* responsive: en pantallas pequeñas, apilar */
+            @media ( max-width : 768px) {
+                .login-card {
+                    flex-direction: column;
+                    padding: 24px;
+                }
+                .login-left {
+                    border-right: none;
+                    border-bottom: 1px solid #e5e7eb;
+                    padding-right: 0;
+                    padding-bottom: 20px;
+                }
+                .login-right {
+                    padding-left: 0;
+                    padding-top: 20px;
+                }
+            }
+
+            /* Link "Olvidé mi contraseña" */
+            .forgot-link{
+                display: block;
+                width: 70%;
+                margin: 10px auto 0;
+                text-align: center;
+                font-size: 13px;
+                font-weight: 600;
+                color: #1f3b57;
+                text-decoration: none;
+            }
+
+            .forgot-link:hover{
+                text-decoration: underline;
+                color: #254569;
+            }
+        </style>
+    </h:head>
+
+    <h:body styleClass="login-page">
+        <div class="login-wrapper">
+            <h:form id="loginForm">
+                <div class="login-card">
+
+                    <!-- COLUMNA IZQUIERDA -->
+                    <div class="login-left">
+                        <h2 class="welcome-title">¡Bienvenido!</h2>
+                        <p class="welcome-subtitle">
+                            Acceso al sistema interno de inventario de la Diócesis.
+                        </p>
+
+                        <h:graphicImage library="img"
+                                        name="LogoDiocesis.jpg"
+                                        styleClass="login-logo" />
+
+                        <div class="welcome-footer">
+                            <div>Sistema de Inventario para la Diócesis</div>
+                            <div><span>Uso interno</span> – Administración y Parroquias</div>
+                        </div>
+                    </div>
+
+                    <!-- COLUMNA DERECHA -->
+                    <div class="login-right">
+
+                        <h2 class="login-header-title">Iniciar Sesión</h2>
+                        <p class="login-header-subtitle">
+                            Sistema de Inventario <span>Diocesano</span>
+                        </p>
+
+                        <p:messages id="msg" showDetail="true" closable="true" />
+
+                        <!-- CÉDULA -->
+                        <div class="login-field">
+                            <label class="login-label" for="cedula">Cédula</label>
+
+                            <div class="field-with-icon">
+                                <i class="pi pi-id-card icon-left"></i>
+
+                                <p:inputText id="cedula" value="#{loginController.usuarioTO.cedula}"
+                                             required="true" requiredMessage="La cédula es obligatoria"
+                                             placeholder="Ingrese su cédula" />
+                            </div>
+                        </div>
+
+                        <!-- CONTRASEÑA -->
+                        <div class="login-field">
+                            <label class="login-label" for="pass">Contraseña</label>
+
+                            <div class="field-with-icon">
+                                <i class="pi pi-lock icon-left"></i>
+
+                                <p:password id="pass" value="#{loginController.usuarioTO.password}"
+                                            required="true" feedback="false"
+                                            requiredMessage="La contraseña es obligatoria"
+                                            placeholder="Ingrese su contraseña" style="width:100%;" />
+                            </div>
+                        </div>
+
+                        <!-- BOTÓN -->
+                        <p:commandButton value="Ingresar"
+                                         action="#{loginController.ingresar()}"
+                                         update="loginForm:msg"
+                                         ajax="false"
+                                         styleClass="login-button"
+                                         icon="pi pi-sign-in" />
+                        <!-- Link Olvide Contraseña -->
+                        <h:link outcome="olvideContrasena.xhtml"
+                            styleClass="forgot-link">
+                                    ¿Olvidaste tu contraseña?
+                        </h:link>
+                        <div class="login-or">o</div>
+
+                        <!-- Botón Registrarse -->
+                        <p:button value="Registrarse"
+                                  outcome="registroUsuario.xhtml"
+                                  styleClass="register-button"
+                                  icon="pi pi-user-plus" />
+                    </div>
+                </div>
+            </h:form>
+        </div>
+    </h:body>
+
+</html>

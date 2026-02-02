@@ -1,0 +1,905 @@
+body.login-page {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* FONDO DE LA BASÍLICA */
+    background-image: url("#{resource['img/Basilica.jpg']}");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.login-wrapper {
+    width: 100%;
+    max-width: 960px;
+    padding: 20px;
+}
+
+.login-card {
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.35);
+    border-top: 5px solid #c89b3c;
+    display: flex;
+    gap: 28px;
+    background: rgba(255, 255, 255, 0.85);
+}
+
+/* columnas izquierda / derecha */
+.login-left, .login-right {
+    flex: 1;
+}
+
+.login-left {
+    border-right: 1px solid #e5e7eb;
+    padding-right: 32px;
+    text-align: center;
+}
+
+.login-right {
+    padding-left: 32px;
+}
+
+/* lado izquierdo */
+.welcome-title {
+    font-size: 32px;
+    font-weight: 800;
+    margin: 0 0 8px;
+    color: #1f2933;
+}
+
+.welcome-subtitle {
+    margin: 0 0 24px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.login-logo {
+    display: block;
+    margin: 0 auto 20px;
+    width: 140px;
+    height: auto;
+}
+
+.welcome-footer {
+    margin-top: 16px;
+    font-size: 13px;
+    color: #6b7280;
+    text-align: center;
+}
+
+.welcome-footer span {
+    color: #c89b3c;
+    font-weight: 600;
+}
+
+/* lado derecho */
+.login-header-title {
+    margin: 0;
+    font-size: 24px;
+    font-weight: 700;
+    color: #1f2933;
+    text-align: center; /* centrado */
+}
+
+.login-header-subtitle {
+    margin: 6px 0 22px;
+    font-size: 14px;
+    color: #6b7280;
+    text-align: center; /* centrado */
+}
+
+.login-header-subtitle span {
+    color: #c89b3c;
+    font-weight: 600;
+}
+
+.login-field {
+    margin-bottom: 16px;
+    text-align: left; /* campos alineados a la izquierda */
+}
+
+.login-label {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 13px;
+    color: #4b5563;
+    font-weight: 600;
+}
+
+/* botón Ingresar */
+.login-button.ui-button {
+    width: 70%;
+    display: block;
+    margin: 0 auto;
+    border-radius: 40px;
+    background: #1f3b57 !important;
+    border: none !important;
+    padding: 0.9rem 1rem;
+    font-weight: 600;
+    font-size: 15px;
+    color: #fff !important;
+    text-align: center !important;
+}
+
+.login-button .ui-button-text.ui-c {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    text-align: center !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.login-button.ui-button:hover {
+    background: #254569 !important;
+}
+
+/* Texto "o" entre botones */
+.login-or {
+    text-align: center;
+    margin: 8px 0 12px 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #4b5563;
+}
+
+/* Botón Registrarse */
+.register-button.ui-button {
+    width: 70%;
+    display: block;
+    margin: 0 auto;
+    border-radius: 40px;
+    background: #c89b3c !important; /* dorado institucional */
+    border: none !important;
+    padding: 0.9rem 1rem;
+    font-weight: 600;
+    font-size: 15px;
+    color: #fff !important;
+    text-align: center !important;
+}
+
+.register-button.ui-button:hover {
+    background: #b38632 !important; /* dorado más oscuro al pasar */
+}
+
+/* Centrado del texto dentro del botón Registrarse */
+.register-button .ui-button-text.ui-c {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+/* Contenedor del input con icono */
+.field-with-icon {
+    position: relative;
+    width: 100%;
+}
+
+/* El input que está dentro del contenedor */
+.field-with-icon .ui-inputfield {
+    width: 100% !important;
+    padding-left: 40px !important; /* espacio para el icono */
+    box-sizing: border-box;
+}
+
+/* Ícono a la izquierda, en negro */
+.field-with-icon .icon-left {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 18px;
+    color: #000000; /* negro */
+    pointer-events: none;
+    z-index: 10;
+}
+
+/* responsive: en pantallas pequeñas, apilar */
+@media (max-width: 768px) {
+    .login-card {
+        flex-direction: column;
+        padding: 24px;
+    }
+    .login-left {
+        border-right: none;
+        border-bottom: 1px solid #e5e7eb;
+        padding-right: 0;
+        padding-bottom: 20px;
+    }
+    .login-right {
+        padding-left: 0;
+        padding-top: 20px;
+    }
+}
+/* Contador de caracteres del textarea */
+.char-counter {
+    display: block;
+    margin-top: 4px;
+    font-size: 12px;
+    color: #6b7280;
+    text-align: right;
+}
+
+/* Lista de tips del lado izquierdo */
+.event-tips {
+    list-style: none;
+    padding: 0;
+    margin: 24px 0 0;
+    text-align: left;
+    font-size: 14px;
+    color: #4b5563;
+}
+
+.event-tips li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 8px;
+}
+
+.event-tips .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 9999px;
+    background: #c89b3c;
+    margin-right: 8px;
+    margin-top: 5px;
+}
+
+/* Contenedor de botones Regresar / Guardar */
+.form-buttons {
+    margin-top: 24px;
+    display: flex;
+    gap: 16px;
+    justify-content: space-between;
+}
+
+.form-buttons .ui-button {
+    flex: 1;
+}
+.tips-title {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1f2933;
+    text-align: left;
+}
+
+.tips-subtitle {
+    margin: 4px 0 8px;
+    font-size: 14px;
+    color: #6b7280;
+    text-align: left;
+}
+
+/* Lista de tips del lado izquierdo */
+.event-tips {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0;
+    text-align: left;
+    font-size: 14px;
+    color: #4b5563;
+    line-height: 1.5;
+    max-width: 420px;
+}
+
+.event-tips li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 8px;
+}
+
+.event-tips .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 9999px;
+    background: #c89b3c;
+    margin-right: 8px;
+    margin-top: 6px;
+}
+/* === ESTILOS DE LA PÁGINA DE EVENTOS === */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("#{resource['img/Basilica.jpg']}");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor-eventos {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.82);
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+}
+
+/* TITULO */
+.titulo-eventos {
+    font-size: 32px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1f2937;
+}
+
+/* BOTONES SUPERIORES */
+.botones-superiores-eventos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.btn-accion-evento {
+    background: #1f3b57 !important;
+    color: #fff !important;
+    padding: 10px 24px !important;
+    border-radius: 30px !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    border: none !important;
+}
+
+.btn-accion-evento:hover {
+    background: #254569 !important;
+}
+
+/* GRID ESTILO TARJETAS */
+.eventos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+    gap: 22px;
+}
+
+/* CARD DE EVENTO */
+.evento-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ENCABEZADO DE TARJETA */
+.evento-header {
+    background: linear-gradient(90deg, #1f3b57, #c89b3c);
+    padding: 12px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* CUERPO DEL EVENTO */
+.evento-body {
+    padding: 15px 18px;
+    flex-grow: 1;
+    font-size: 14px;
+    color: #374151;
+}
+
+.evento-body h3 {
+    margin: 4px 0 6px;
+    font-size: 19px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.evento-icono {
+    color: #c026d3;
+    margin-right: 5px;
+    font-size: 14px;
+}
+
+.evento-fecha {
+    margin-top: 6px;
+}
+
+/* DESCRIPCIÓN CON SCROLL */
+.evento-descripcion {
+    margin-top: 6px;
+    max-height: 120px;
+}
+
+.scroll-descripcion,
+.scroll-descripcion .ui-scrollpanel-content {
+    background: transparent !important;
+    border: none !important;
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.45;
+}
+
+/* === ESTILOS DE LA PÁGINA DE EVENTOS === */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url("#{resource['img/Basilica.jpg']}");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.contenedor-eventos {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.82);
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.25);
+}
+
+/* TITULO */
+.titulo-eventos {
+    font-size: 32px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1f2937;
+}
+
+/* BOTONES SUPERIORES */
+.botones-superiores-eventos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.btn-accion-evento {
+    background: #1f3b57 !important;
+    color: #fff !important;
+    padding: 10px 24px !important;
+    border-radius: 30px !important;
+    font-weight: 600 !important;
+    font-size: 14px !important;
+    border: none !important;
+}
+
+.btn-accion-evento:hover {
+    background: #254569 !important;
+}
+
+/* GRID ESTILO TARJETAS */
+.eventos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(330px, 1fr));
+    gap: 22px;
+}
+
+/* CARD DE EVENTO */
+.evento-card {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+    overflow: visible;
+    overflow: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ENCABEZADO DE TARJETA */
+.evento-header {
+    background: linear-gradient(90deg, #1f3b57, #c89b3c);
+    padding: 12px;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* CUERPO DEL EVENTO */
+.evento-body {
+    padding: 15px 18px;
+    flex-grow: 1;
+    font-size: 14px;
+    color: #374151;
+}
+
+.evento-body h3 {
+    margin: 4px 0 6px;
+    font-size: 19px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.evento-icono {
+    color: #c026d3;
+    margin-right: 5px;
+    font-size: 14px;
+}
+
+.evento-fecha {
+    margin-top: 6px;
+}
+
+/* DESCRIPCIÓN CON SCROLL NATIVO */
+.evento-descripcion-scroll {
+    margin-top: 6px;
+    max-height: 160px;     /* le subí un poquito */
+    overflow-y: auto;
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.45;
+    padding-right: 4px;
+}
+
+
+/* FOOTER DE TARJETA */
+.evento-footer {
+    padding: 10px 18px;
+    font-size: 13px;
+    color: #6b7280;
+    background: #f3f4f6;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ====== ADENDUM UI (FULL WIDTH) ====== */
+
+/* Wrapper ancho (más espacio lateral) */
+.wide-wrapper{
+    width: 100%;
+    max-width: 1400px;   /* más grande a los lados */
+    padding: 20px;
+    margin: 0 auto;
+}
+
+/* Card grande transparente */
+.wide-card{
+    width: 100%;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.35);
+    border-top: 5px solid #c89b3c;
+    background: rgba(255, 255, 255, 0.85);
+}
+
+/* Barra superior (Regresar) */
+.top-actions-wide{
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 14px;
+}
+
+/* Botón regresar igual look que el azul */
+.back-like-reload.ui-button{
+    width: auto !important;
+    padding: 0.65rem 1.2rem !important;
+    border-radius: 40px !important;
+}
+
+/* Input expediente full width pero con buen límite */
+.input-wide-full{
+    width: 100% !important;
+    max-width: 520px;
+}
+
+/* Botones Agregar Gasto / Observaciones a la par */
+.wide-buttons{
+    justify-content: flex-start;
+}
+
+/* Separador suave */
+.soft-sep{
+    margin: 18px 0;
+    opacity: 0.65;
+}
+
+/* Títulos de sección */
+.section-title{
+    margin: 12px 0 10px;
+    font-size: 16px;
+    font-weight: 700;
+    color: #1f2933;
+}
+
+/* Tablas bonitas */
+.pretty-table{
+    width: 100%;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+.pretty-table .ui-datatable-header,
+.pretty-table .ui-datatable-footer{
+    background: transparent !important;
+    border: none !important;
+}
+
+.pretty-table thead th{
+    background: #f3f4f6 !important;
+    color: #111827 !important;
+    font-weight: 700 !important;
+    border: none !important;
+}
+
+.pretty-table tbody td{
+    border-color: #e5e7eb !important;
+}
+
+/* Recomendaciones */
+.wide-recs{
+    width: 100%;
+    border: none !important;
+    background: transparent !important;
+}
+
+.inline-row{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    padding: 8px 0;
+}
+
+.rec-fecha{
+    color: #4b5563;
+    font-size: 13px;
+}
+
+/* Botón Guardar Todo ancho */
+.save-wide-full.ui-button{
+    width: 100% !important;
+    max-width: 520px;
+}
+
+/* Mejora visual de dialogs */
+.ui-dialog .ui-dialog-titlebar{
+    background: #1f3b57 !important;
+    color: #fff !important;
+    border: none !important;
+}
+
+.ui-dialog .ui-dialog-content{
+    background: rgba(255,255,255,0.98) !important;
+}
+
+
+/* ===== Mostrar Expediente (Navbar + Layout) ===== */
+
+.contenedor-expedientes {
+    width: min(1400px, 96vw);
+    margin: 28px auto;
+    padding: 18px;
+    border-radius: 18px;
+    background: rgba(255,255,255,0.82);
+    box-shadow: 0 18px 45px rgba(15, 23, 42, 0.20);
+    border-top: 5px solid #c89b3c;
+}
+
+/* Navbar */
+.exp-navbar {
+    position: sticky;
+    top: 16px;
+    z-index: 50;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+
+    padding: 14px 16px;
+    margin-bottom: 16px;
+
+    border-radius: 16px;
+    border: 1px solid rgba(255,255,255,0.35);
+
+    background: rgba(255,255,255,0.72);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.12);
+}
+
+.exp-navbar-title {
+    font-size: 22px;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1.1;
+}
+
+.exp-navbar-subtitle {
+    margin-top: 4px;
+    font-size: 13px;
+    color: #6b7280;
+}
+
+.exp-navbar-right {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+/* Reutiliza tus botones base */
+.nav-btn.ui-button {
+    border-radius: 9999px !important;
+    border: none !important;
+    padding: 0.65rem 1.05rem !important;
+    font-weight: 700 !important;
+    font-size: 14px !important;
+}
+
+/* Azul */
+.nav-btn-primary.ui-button {
+    background: #1f3b57 !important;
+    color: #fff !important;
+}
+.nav-btn-primary.ui-button:hover {
+    background: #254569 !important;
+}
+
+/* Dorado */
+.nav-btn-secondary.ui-button {
+    background: #c89b3c !important;
+    color: #fff !important;
+}
+.nav-btn-secondary.ui-button:hover {
+    background: #b38632 !important;
+}
+
+/* Variante pequeña */
+.small-btn.ui-button {
+    padding: 0.55rem 0.95rem !important;
+    font-size: 13px !important;
+}
+
+/* Botoncitos de ícono (archivos / subir) */
+.mini-action-btn.ui-button {
+    border-radius: 12px !important;
+    border: none !important;
+    padding: 0.6rem 0.75rem !important;
+    background: #1f3b57 !important;
+    color: #fff !important;
+}
+.mini-action-btn.ui-button:hover {
+    background: #254569 !important;
+}
+
+/* Tabla más limpia (apoya tus pretty-table) */
+.wide-table {
+    width: 100%;
+}
+.wide-table .ui-datatable-tablewrapper {
+    overflow-x: auto;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .exp-navbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    .exp-navbar-right {
+        justify-content: space-between;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* La card debe ser referencia para el absolute */
+.evento-card{
+  position: relative;
+}
+
+/* Botón en esquina superior derecha */
+.evento-card .evento-edit-btn{
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 20;
+}
+
+/* Quitar estilos PrimeFaces (fondo azul, bordes, padding, etc.) */
+.evento-card .evento-edit-btn.ui-button,
+.evento-card .evento-edit-btn.ui-button.ui-state-default{
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  min-width: 0 !important;
+  height: auto !important;
+}
+
+/* Estilo del texto (⚙) */
+.evento-card .evento-edit-btn.ui-button .ui-button-text{
+  padding: 0 !important;        /* quita “caja” interna */
+  color: #fff !important;       /* blanco */
+  font-size: 22px !important;   /* más grande */
+  line-height: 1 !important;
+  font-weight: 700;
+}
+
+/* Hover sin fondo */
+.evento-card .evento-edit-btn.ui-button:hover{
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  transform: scale(1.08);
+  cursor: pointer;
+}
+
+/* Quitar outline/focus */
+.evento-card .evento-edit-btn.ui-button:focus,
+.evento-card .evento-edit-btn.ui-button:active{
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+/* ====== FIX: Botones Guardar/Cancelar en Adendum ====== */
+
+/* Contenedor de los botones inferiores (Guardar / Cancelar) */
+.save-row{
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* Guardar Cambios: un poquito más pequeño */
+.save-row .save-medium.ui-button{
+  width: 420px !important;     /* ajustá si querés 380/400/450 */
+  max-width: 90vw !important;
+  display: inline-block !important;
+  margin: 0 !important;
+}
+
+/* Cancelar Cambios: mismo look azul pero NO enorme */
+.save-row .cancel-button.ui-button{
+  width: 260px !important;     /* tamaño “normal” */
+  max-width: 90vw !important;
+  display: inline-block !important;
+  margin: 0 !important;
+}
+
+/* Evita que .login-button fuerce 70% dentro de save-row */
+.save-row .ui-button.login-button{
+  width: auto !important;
+  display: inline-block !important;
+  margin: 0 !important;
+}
+
+/* Botón gris (acciones secundarias como cambiar contraseña) */
+.nav-btn-muted.ui-button {
+    background: #6b7280 !important;   /* gris elegante */
+    color: #fff !important;
+}
+
+.nav-btn-muted.ui-button:hover {
+    background: #4b5563 !important;   /* gris más oscuro */
+}

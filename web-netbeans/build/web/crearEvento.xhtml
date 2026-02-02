@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core"
+      xmlns:p="http://primefaces.org/ui">
+
+    <h:head>
+        <title>Crear Evento</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+        <!-- Referencia al CSS externo -->
+        <h:outputStylesheet library="css" name="styles.css" />
+        <h:outputStylesheet library="primefaces" name="primeicons/primeicons.css" />
+    </h:head>
+
+    <h:body styleClass="login-page">
+
+        <div class="login-wrapper">
+            <div class="login-card">
+
+                <!-- Columna izquierda -->
+                <div class="login-left">
+                    <h1 class="welcome-title">Crear evento</h1>
+
+                    <p class="welcome-subtitle">
+                        Configure aquí la información del evento que desea registrar.
+                    </p>
+
+                    <h2 class="tips-title">Recomendaciones</h2>
+                    <p class="tips-subtitle">
+                        Ten en cuenta lo siguiente antes de guardar el evento:
+                    </p>
+
+                    <ul class="event-tips">
+                        <li>
+                            <span class="dot"></span>
+                            Use un nombre claro para identificar fácilmente el evento.
+                        </li>
+                        <li>
+                            <span class="dot"></span>
+                            Indique el lugar exacto donde se realizará.
+                        </li>
+                        <li>
+                            <span class="dot"></span>
+                            Añada una descripción con los detalles más importantes.
+                        </li>
+                        <li>
+                            <span class="dot"></span>
+                            Verifique la fecha antes de guardar el evento.
+                        </li>
+                    </ul>
+
+                    <p class="welcome-footer">
+                        Sistema de gestión de eventos <span>Parroquia</span>
+                    </p>
+                </div>
+
+                <!-- Columna derecha -->
+                <div class="login-right">
+                    <h:form id="formEvento">
+
+                        <!-- Mensajes de validación / éxito -->
+                        <p:growl id="msgs" showDetail="true" life="5000" globalOnly="false" />
+
+                        <h3 class="login-header-title">Datos del evento</h3>
+                        <p class="login-header-subtitle">
+                            Complete los campos para <span>registrar</span> el evento.
+                        </p>
+
+                        <!-- Nombre del evento -->
+                        <div class="login-field">
+                            <label class="login-label" for="nombreEvento">Nombre del evento</label>
+                            <p:inputText id="nombreEvento"
+                                         value="#{eventoController.nombreEvento}"
+                                         required="true"
+                                         requiredMessage="El nombre del evento es obligatorio."
+                                         placeholder="Ej: Convivio parroquial" />
+                        </div>
+
+                        <!-- Lugar del evento -->
+                        <div class="login-field">
+                            <label class="login-label" for="lugarEvento">Lugar del evento</label>
+                            <p:inputText id="lugarEvento"
+                                         value="#{eventoController.lugarEvento}"
+                                         required="true"
+                                         requiredMessage="El lugar del evento es obligatorio."
+                                         placeholder="Ej: Salón parroquial" />
+                        </div>
+
+                        <!-- Descripción -->
+                        <div class="login-field">
+                            <label class="login-label" for="descripcion">Descripción</label>
+                            <p:inputTextarea id="descripcion"
+                                             value="#{eventoController.descripcion}"
+                                             rows="5" cols="30"
+                                             maxlength="255"
+                                             autoResize="false"
+                                             required="true"
+                                             requiredMessage="La descripción del evento es obligatoria."
+                                             placeholder="Describa brevemente el evento..." />
+                        </div>
+
+                        <!-- Parroquia del evento -->
+                        <div class="login-field">
+                            <label class="login-label" for="parroquia">Parroquia de evento</label>
+                            <p:selectOneMenu id="parroquia"
+                                             value="#{eventoController.parroquiaSeleccionada}"
+                                             converter="parroquiaEventoConverter"
+                                             required="true"
+                                             requiredMessage="Debe seleccionar una parroquia.">
+                                <f:selectItem itemLabel="Seleccione una parroquia"
+                                              itemValue="#{null}" noSelectionOption="true" />
+
+                                <f:selectItems value="#{eventoController.parroquias}"
+                                               var="p"
+                                               itemValue="#{p}"
+                                               itemLabel="#{p.nombreParroquia}" />
+                                <f:facet name="footer">
+                                    <p:separator style="margin:0;" />
+                                </f:facet>
+
+                            </p:selectOneMenu>
+                        </div>
+
+                        <!-- Fecha del evento -->
+                        <div class="login-field">
+                            <label class="login-label" for="basic">Fecha del evento</label>
+                            <p:datePicker id="basic"
+                                          value="#{eventoController.fechaEvento}"
+                                          required="true"
+                                          requiredMessage="La fecha del evento es obligatoria."
+                                          placeholder="Seleccione la fecha" />
+                        </div>
+
+                        <!-- Botones -->
+                        <div class="form-buttons">
+                            <!-- Botón Regresar -->
+                            <p:commandButton value="Regresar"
+                                             type="button"
+                                             onclick="window.history.back();"
+                                             styleClass="register-button" />
+
+                            <!-- Botón Guardar -->
+                            <p:commandButton value="Guardar evento"
+                                             action="#{eventoController.guardar}"
+                                             process="@form"
+                                             update="formEvento msgs"
+                                             styleClass="login-button" />
+                        </div>
+
+                    </h:form>
+                </div>
+
+            </div>
+        </div>
+
+    </h:body>
+</html>

@@ -1,0 +1,1175 @@
+02-Dec-2025 09:03:16.559 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nombre de la versión del servidor: Apache Tomcat/9.0.112
+02-Dec-2025 09:03:16.563 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:                      Nov 6 2025 07:46:18 UTC
+02-Dec-2025 09:03:16.563 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Número de versión de servidor:     9.0.112.0
+02-Dec-2025 09:03:16.563 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:                           Mac OS X
+02-Dec-2025 09:03:16.563 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Versión de Systema Operativo:      14.6.1
+02-Dec-2025 09:03:16.563 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Arquitectura:                      aarch64
+02-Dec-2025 09:03:16.563 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:                         /Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home
+02-Dec-2025 09:03:16.564 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:                       17.0.12+8-LTS-286
+02-Dec-2025 09:03:16.564 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Vededor JVM:                       Oracle Corporation
+02-Dec-2025 09:03:16.564 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:                     /Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112
+02-Dec-2025 09:03:16.564 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:                     /Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112
+02-Dec-2025 09:03:16.574 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.lang=ALL-UNNAMED
+02-Dec-2025 09:03:16.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+02-Dec-2025 09:03:16.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+02-Dec-2025 09:03:16.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.io=ALL-UNNAMED
+02-Dec-2025 09:03:16.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.util=ALL-UNNAMED
+02-Dec-2025 09:03:16.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+02-Dec-2025 09:03:16.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+02-Dec-2025 09:03:16.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.util.logging.config.file=/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/logging.properties
+02-Dec-2025 09:03:16.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+02-Dec-2025 09:03:16.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dhttp.nonProxyHosts=localhost|127.0.0.1|MacBook-Pro-de-Reychel.local
+02-Dec-2025 09:03:16.575 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djdk.tls.ephemeralDHKeySize=2048
+02-Dec-2025 09:03:16.576 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+02-Dec-2025 09:03:16.576 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dsun.io.useCanonCaches=false
+02-Dec-2025 09:03:16.576 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+02-Dec-2025 09:03:16.576 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dignore.endorsed.dirs=
+02-Dec-2025 09:03:16.576 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dcatalina.base=/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112
+02-Dec-2025 09:03:16.576 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dcatalina.home=/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112
+02-Dec-2025 09:03:16.576 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.io.tmpdir=/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/temp
+02-Dec-2025 09:03:16.585 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent La biblioteca nativa de Apache Tomcat basada en ARP que permite un rendimiento óptimo en entornos de desarrollo no ha sido hallada en java.library.path: [/Users/reyvn/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+02-Dec-2025 09:03:16.784 INFO [main] org.apache.coyote.AbstractProtocol.init Inicializando el manejador de protocolo ["http-nio-8080"]
+
+02-Dec-2025 09:03:16.808 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [399] milliseconds
+02-Dec-2025 09:03:16.834 INFO [main] org.apache.catalina.core.StandardService.startInternal Arrancando servicio [Catalina]
+02-Dec-2025 09:03:16.834 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.112]
+02-Dec-2025 09:03:16.838 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/docs] de la aplicación web
+02-Dec-2025 09:03:17.008 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/docs] has finished in [167] ms
+02-Dec-2025 09:03:17.008 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/manager] de la aplicación web
+02-Dec-2025 09:03:17.029 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/manager] has finished in [21] ms
+02-Dec-2025 09:03:17.029 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/examples] de la aplicación web
+02-Dec-2025 09:03:17.184 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/examples] has finished in [155] ms
+02-Dec-2025 09:03:17.185 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/ROOT] de la aplicación web
+02-Dec-2025 09:03:17.196 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/ROOT] has finished in [11] ms
+02-Dec-2025 09:03:17.196 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/host-manager] de la aplicación web
+02-Dec-2025 09:03:17.211 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/host-manager] has finished in [15] ms
+02-Dec-2025 09:03:17.214 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+02-Dec-2025 09:03:17.224 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [415] milliseconds
+02-Dec-2025 09:03:25.265 INFO [http-nio-8080-exec-10] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml]
+02-Dec-2025 09:03:25.267 WARNING [http-nio-8080-exec-10] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/ProyectoComponentesWeb] in deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has been ignored
+02-Dec-2025 09:03:26.114 INFO [http-nio-8080-exec-10] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 09:03:26.158 INFO [http-nio-8080-exec-10] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.2.20 ( 20190731-0757 59754ac80c05d61848a08939ddd11a324f2345ac) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 09:03:26.261 INFO [http-nio-8080-exec-10] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 09:03:26.629 INFO [http-nio-8080-exec-10] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 12.0.0
+02-Dec-2025 09:03:26.630 SEVERE [http-nio-8080-exec-10] com.sun.faces.config.ConfigureListener.contextInitialized Critical error during deployment: 
+	java.lang.NoSuchMethodError: 'void javax.faces.application.Application.addSearchKeywordResolver(javax.faces.component.search.SearchKeywordResolver)'
+		at org.primefaces.util.Jsf23Helper.addSearchKeywordResolvers(Jsf23Helper.java:38)
+		at org.primefaces.webapp.PostConstructApplicationEventListener.processEvent(PostConstructApplicationEventListener.java:55)
+		at javax.faces.event.SystemEvent.processListener(SystemEvent.java:108)
+		at com.sun.faces.application.ApplicationImpl.processListeners(ApplicationImpl.java:2169)
+		at com.sun.faces.application.ApplicationImpl.invokeListenersFor(ApplicationImpl.java:2142)
+		at com.sun.faces.application.ApplicationImpl.publishEvent(ApplicationImpl.java:294)
+		at com.sun.faces.config.ConfigManager.publishPostConfigEvent(ConfigManager.java:704)
+		at com.sun.faces.config.ConfigureListener.contextInitialized(ConfigureListener.java:270)
+		at org.apache.catalina.core.StandardContext.listenerStart(StandardContext.java:4045)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4489)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:597)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:569)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:601)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:677)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:526)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1650)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.tomcat.util.modeler.BaseModelMBean.invoke(BaseModelMBean.java:249)
+		at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.invoke(DefaultMBeanServerInterceptor.java:814)
+		at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.invoke(JmxMBeanServer.java:802)
+		at org.apache.catalina.manager.ManagerServlet.check(ManagerServlet.java:1468)
+		at org.apache.catalina.manager.ManagerServlet.deploy(ManagerServlet.java:941)
+		at org.apache.catalina.manager.ManagerServlet.doGet(ManagerServlet.java:304)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:529)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.filters.HttpHeaderSecurityFilter.doFilter(HttpHeaderSecurityFilter.java:129)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:596)
+		at org.apache.catalina.valves.RequestFilterValve.process(RequestFilterValve.java:352)
+		at org.apache.catalina.valves.RemoteCIDRValve.invoke(RemoteCIDRValve.java:138)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+02-Dec-2025 09:03:26.632 SEVERE [http-nio-8080-exec-10] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+02-Dec-2025 09:03:26.632 SEVERE [http-nio-8080-exec-10] org.apache.catalina.core.StandardContext.startInternal Falló en arranque del Contexto [/ProyectoComponentesWeb] debido a errores previos
+02-Dec-2025 09:03:26.636 WARNING [http-nio-8080-exec-10] com.sun.faces.config.ConfigureListener.contextDestroyed Unexpected state during contextDestroyed: no ConfigManager instance in current ServletContext but one is expected to exist.
+02-Dec-2025 09:03:26.643 INFO [http-nio-8080-exec-10] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has finished in [1.378] ms
+02-Dec-2025 13:11:04.191 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.undeploy Repliegue (undeploy) de la aplicación web que tiene como trayectoria de contexto [/ProyectoComponentesWeb]
+02-Dec-2025 13:11:04.208 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml]
+02-Dec-2025 13:11:04.217 WARNING [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/ProyectoComponentesWeb] in deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has been ignored
+02-Dec-2025 13:11:04.228 SEVERE [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployDescriptor Error durante el despliegue del descriptor de configuración [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml]
+	java.lang.IllegalStateException: Error starting child
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:600)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:569)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:601)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:677)
+		at org.apache.catalina.startup.HostConfig$DeployDescriptor.run(HostConfig.java:1836)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:82)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployDescriptors(HostConfig.java:572)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:463)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1625)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:305)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:109)
+		at org.apache.catalina.core.ContainerBase.backgroundProcess(ContainerBase.java:971)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1170)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1174)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.run(ContainerBase.java:1152)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+		at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+		at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+	Caused by: org.apache.catalina.LifecycleException: Failed to start component [org.apache.catalina.webresources.StandardRoot@13cec908]
+		at org.apache.catalina.util.LifecycleBase.handleSubClassException(LifecycleBase.java:404)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:179)
+		at org.apache.catalina.core.StandardContext.resourcesStart(StandardContext.java:4160)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4282)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:597)
+		... 24 more
+	Caused by: java.lang.IllegalArgumentException: The main resource set specified [/Users/reyvn/Desktop/Componentes/ProyectoComponentesWeb/build/web] is not a directory or war file, or is not readable (it does not exist or permissions to access it are missing)
+		at org.apache.catalina.webresources.StandardRoot.createMainResourceSet(StandardRoot.java:758)
+		at org.apache.catalina.webresources.StandardRoot.startInternal(StandardRoot.java:715)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		... 28 more
+02-Dec-2025 13:11:04.232 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has finished in [23] ms
+02-Dec-2025 13:11:14.246 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.reload Falló la recarga del contexto [/ProyectoComponentesWeb]
+02-Dec-2025 13:11:15.095 INFO [Catalina-utility-2] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 13:11:15.124 INFO [Catalina-utility-2] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.2.20 ( 20190731-0757 59754ac80c05d61848a08939ddd11a324f2345ac) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 13:11:15.178 INFO [Catalina-utility-2] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 13:11:15.561 INFO [Catalina-utility-2] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 13:11:15.561 SEVERE [Catalina-utility-2] com.sun.faces.config.ConfigureListener.contextInitialized Critical error during deployment: 
+	java.lang.NoSuchMethodError: 'void javax.faces.application.Application.addSearchKeywordResolver(javax.faces.component.search.SearchKeywordResolver)'
+		at org.primefaces.util.Jsf23Helper.addSearchKeywordResolvers(Jsf23Helper.java:38)
+		at org.primefaces.webapp.PostConstructApplicationEventListener.processEvent(PostConstructApplicationEventListener.java:56)
+		at javax.faces.event.SystemEvent.processListener(SystemEvent.java:108)
+		at com.sun.faces.application.ApplicationImpl.processListeners(ApplicationImpl.java:2169)
+		at com.sun.faces.application.ApplicationImpl.invokeListenersFor(ApplicationImpl.java:2142)
+		at com.sun.faces.application.ApplicationImpl.publishEvent(ApplicationImpl.java:294)
+		at com.sun.faces.config.ConfigManager.publishPostConfigEvent(ConfigManager.java:704)
+		at com.sun.faces.config.ConfigureListener.contextInitialized(ConfigureListener.java:270)
+		at org.apache.catalina.core.StandardContext.listenerStart(StandardContext.java:4045)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4489)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.startup.HostConfig.reload(HostConfig.java:1420)
+		at org.apache.catalina.startup.HostConfig.checkResources(HostConfig.java:1386)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1612)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:305)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:109)
+		at org.apache.catalina.core.ContainerBase.backgroundProcess(ContainerBase.java:971)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1170)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1174)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.run(ContainerBase.java:1152)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+		at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+		at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+02-Dec-2025 13:11:15.562 SEVERE [Catalina-utility-2] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+02-Dec-2025 13:11:15.562 SEVERE [Catalina-utility-2] org.apache.catalina.core.StandardContext.startInternal Falló en arranque del Contexto [/ProyectoComponentesWeb] debido a errores previos
+02-Dec-2025 13:11:15.565 WARNING [Catalina-utility-2] com.sun.faces.config.ConfigureListener.contextDestroyed Unexpected state during contextDestroyed: no ConfigManager instance in current ServletContext but one is expected to exist.
+02-Dec-2025 13:11:25.122 INFO [http-nio-8080-exec-19] org.apache.catalina.util.LifecycleBase.stop The stop() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/ProyectoComponentesWeb]] after stop() had already been called. The second call will be ignored.
+02-Dec-2025 13:11:25.626 INFO [http-nio-8080-exec-19] org.apache.catalina.startup.HostConfig.undeploy Repliegue (undeploy) de la aplicación web que tiene como trayectoria de contexto [/ProyectoComponentesWeb]
+02-Dec-2025 13:11:25.634 INFO [http-nio-8080-exec-16] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml]
+02-Dec-2025 13:11:25.635 WARNING [http-nio-8080-exec-16] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/ProyectoComponentesWeb] in deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has been ignored
+02-Dec-2025 13:11:26.363 INFO [http-nio-8080-exec-16] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 13:11:26.401 INFO [http-nio-8080-exec-16] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.2.20 ( 20190731-0757 59754ac80c05d61848a08939ddd11a324f2345ac) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 13:11:26.452 INFO [http-nio-8080-exec-16] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 13:11:26.716 INFO [http-nio-8080-exec-16] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 13:11:26.717 SEVERE [http-nio-8080-exec-16] com.sun.faces.config.ConfigureListener.contextInitialized Critical error during deployment: 
+	java.lang.NoSuchMethodError: 'void javax.faces.application.Application.addSearchKeywordResolver(javax.faces.component.search.SearchKeywordResolver)'
+		at org.primefaces.util.Jsf23Helper.addSearchKeywordResolvers(Jsf23Helper.java:38)
+		at org.primefaces.webapp.PostConstructApplicationEventListener.processEvent(PostConstructApplicationEventListener.java:56)
+		at javax.faces.event.SystemEvent.processListener(SystemEvent.java:108)
+		at com.sun.faces.application.ApplicationImpl.processListeners(ApplicationImpl.java:2169)
+		at com.sun.faces.application.ApplicationImpl.invokeListenersFor(ApplicationImpl.java:2142)
+		at com.sun.faces.application.ApplicationImpl.publishEvent(ApplicationImpl.java:294)
+		at com.sun.faces.config.ConfigManager.publishPostConfigEvent(ConfigManager.java:704)
+		at com.sun.faces.config.ConfigureListener.contextInitialized(ConfigureListener.java:270)
+		at org.apache.catalina.core.StandardContext.listenerStart(StandardContext.java:4045)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4489)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:597)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:569)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:601)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:677)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:526)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1650)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.tomcat.util.modeler.BaseModelMBean.invoke(BaseModelMBean.java:249)
+		at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.invoke(DefaultMBeanServerInterceptor.java:814)
+		at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.invoke(JmxMBeanServer.java:802)
+		at org.apache.catalina.manager.ManagerServlet.check(ManagerServlet.java:1468)
+		at org.apache.catalina.manager.ManagerServlet.deploy(ManagerServlet.java:941)
+		at org.apache.catalina.manager.ManagerServlet.doGet(ManagerServlet.java:304)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:529)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.filters.HttpHeaderSecurityFilter.doFilter(HttpHeaderSecurityFilter.java:129)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:596)
+		at org.apache.catalina.valves.RequestFilterValve.process(RequestFilterValve.java:352)
+		at org.apache.catalina.valves.RemoteCIDRValve.invoke(RemoteCIDRValve.java:138)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+02-Dec-2025 13:11:26.718 SEVERE [http-nio-8080-exec-16] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+02-Dec-2025 13:11:26.719 SEVERE [http-nio-8080-exec-16] org.apache.catalina.core.StandardContext.startInternal Falló en arranque del Contexto [/ProyectoComponentesWeb] debido a errores previos
+02-Dec-2025 13:11:26.720 WARNING [http-nio-8080-exec-16] com.sun.faces.config.ConfigureListener.contextDestroyed Unexpected state during contextDestroyed: no ConfigManager instance in current ServletContext but one is expected to exist.
+02-Dec-2025 13:11:26.723 INFO [http-nio-8080-exec-16] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has finished in [1.089] ms
+02-Dec-2025 13:16:49.045 INFO [main] org.apache.catalina.core.StandardServer.await Se ha recibido un comando de apagado a través del puerto de apagado. Parando la instancia del Servidor.
+02-Dec-2025 13:16:49.050 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+02-Dec-2025 13:16:49.058 INFO [main] org.apache.catalina.core.StandardService.stopInternal Parando servicio [Catalina]
+02-Dec-2025 13:16:49.070 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+02-Dec-2025 13:16:49.089 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+02-Dec-2025 13:23:44.548 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Nombre de la versión del servidor: Apache Tomcat/9.0.112
+02-Dec-2025 13:23:44.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:                      Nov 6 2025 07:46:18 UTC
+02-Dec-2025 13:23:44.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Número de versión de servidor:     9.0.112.0
+02-Dec-2025 13:23:44.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:                           Mac OS X
+02-Dec-2025 13:23:44.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Versión de Systema Operativo:      14.6.1
+02-Dec-2025 13:23:44.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Arquitectura:                      aarch64
+02-Dec-2025 13:23:44.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:                         /Library/Java/JavaVirtualMachines/jdk-17.jdk/Contents/Home
+02-Dec-2025 13:23:44.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:                       17.0.12+8-LTS-286
+02-Dec-2025 13:23:44.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Vededor JVM:                       Oracle Corporation
+02-Dec-2025 13:23:44.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:                     /Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112
+02-Dec-2025 13:23:44.552 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:                     /Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112
+02-Dec-2025 13:23:44.561 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.lang=ALL-UNNAMED
+02-Dec-2025 13:23:44.561 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.io=ALL-UNNAMED
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.util=ALL-UNNAMED
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.util.logging.config.file=/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/logging.properties
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dhttp.nonProxyHosts=localhost|127.0.0.1|MacBook-Pro-de-Reychel.local
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djdk.tls.ephemeralDHKeySize=2048
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dsun.io.useCanonCaches=false
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dorg.apache.catalina.security.SecurityListener.UMASK=0027
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dignore.endorsed.dirs=
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dcatalina.base=/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112
+02-Dec-2025 13:23:44.562 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Dcatalina.home=/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112
+02-Dec-2025 13:23:44.563 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument:             -Djava.io.tmpdir=/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/temp
+02-Dec-2025 13:23:44.569 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent La biblioteca nativa de Apache Tomcat basada en ARP que permite un rendimiento óptimo en entornos de desarrollo no ha sido hallada en java.library.path: [/Users/reyvn/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:.]
+02-Dec-2025 13:23:44.800 INFO [main] org.apache.coyote.AbstractProtocol.init Inicializando el manejador de protocolo ["http-nio-8080"]
+
+02-Dec-2025 13:23:44.836 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [431] milliseconds
+02-Dec-2025 13:23:44.886 INFO [main] org.apache.catalina.core.StandardService.startInternal Arrancando servicio [Catalina]
+02-Dec-2025 13:23:44.887 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/9.0.112]
+02-Dec-2025 13:23:44.897 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml]
+02-Dec-2025 13:23:44.919 WARNING [main] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/ProyectoComponentesWeb] in deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has been ignored
+02-Dec-2025 13:23:46.256 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 13:23:46.297 INFO [main] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.2.20 ( 20190731-0757 59754ac80c05d61848a08939ddd11a324f2345ac) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 13:23:46.418 INFO [main] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 13:23:46.870 INFO [main] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 13:23:46.871 SEVERE [main] com.sun.faces.config.ConfigureListener.contextInitialized Critical error during deployment: 
+	java.lang.NoSuchMethodError: 'void javax.faces.application.Application.addSearchKeywordResolver(javax.faces.component.search.SearchKeywordResolver)'
+		at org.primefaces.util.Jsf23Helper.addSearchKeywordResolvers(Jsf23Helper.java:38)
+		at org.primefaces.webapp.PostConstructApplicationEventListener.processEvent(PostConstructApplicationEventListener.java:56)
+		at javax.faces.event.SystemEvent.processListener(SystemEvent.java:108)
+		at com.sun.faces.application.ApplicationImpl.processListeners(ApplicationImpl.java:2169)
+		at com.sun.faces.application.ApplicationImpl.invokeListenersFor(ApplicationImpl.java:2142)
+		at com.sun.faces.application.ApplicationImpl.publishEvent(ApplicationImpl.java:294)
+		at com.sun.faces.config.ConfigManager.publishPostConfigEvent(ConfigManager.java:704)
+		at com.sun.faces.config.ConfigureListener.contextInitialized(ConfigureListener.java:270)
+		at org.apache.catalina.core.StandardContext.listenerStart(StandardContext.java:4045)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4489)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:597)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:569)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:601)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:677)
+		at org.apache.catalina.startup.HostConfig$DeployDescriptor.run(HostConfig.java:1836)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:82)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:123)
+		at org.apache.catalina.startup.HostConfig.deployDescriptors(HostConfig.java:572)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:463)
+		at org.apache.catalina.startup.HostConfig.start(HostConfig.java:1576)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:309)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:109)
+		at org.apache.catalina.util.LifecycleBase.setStateInternal(LifecycleBase.java:389)
+		at org.apache.catalina.util.LifecycleBase.setState(LifecycleBase.java:336)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:774)
+		at org.apache.catalina.core.StandardHost.startInternal(StandardHost.java:719)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1201)
+		at org.apache.catalina.core.ContainerBase$StartChild.call(ContainerBase.java:1191)
+		at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:264)
+		at org.apache.tomcat.util.threads.InlineExecutorService.execute(InlineExecutorService.java:82)
+		at java.base/java.util.concurrent.AbstractExecutorService.submit(AbstractExecutorService.java:145)
+		at org.apache.catalina.core.ContainerBase.startInternal(ContainerBase.java:747)
+		at org.apache.catalina.core.StandardEngine.startInternal(StandardEngine.java:209)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.StandardService.startInternal(StandardService.java:410)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.StandardServer.startInternal(StandardServer.java:872)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:736)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:342)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+02-Dec-2025 13:23:46.873 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+02-Dec-2025 13:23:46.882 SEVERE [main] org.apache.catalina.core.StandardContext.startInternal Falló en arranque del Contexto [/ProyectoComponentesWeb] debido a errores previos
+02-Dec-2025 13:23:46.885 WARNING [main] com.sun.faces.config.ConfigureListener.contextDestroyed Unexpected state during contextDestroyed: no ConfigManager instance in current ServletContext but one is expected to exist.
+02-Dec-2025 13:23:46.893 INFO [main] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has finished in [1.995] ms
+02-Dec-2025 13:23:46.893 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/docs] de la aplicación web
+02-Dec-2025 13:23:46.916 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/docs] has finished in [23] ms
+02-Dec-2025 13:23:46.916 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/manager] de la aplicación web
+02-Dec-2025 13:23:46.939 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/manager] has finished in [23] ms
+02-Dec-2025 13:23:46.939 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/examples] de la aplicación web
+02-Dec-2025 13:23:47.097 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/examples] has finished in [156] ms
+02-Dec-2025 13:23:47.097 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/ROOT] de la aplicación web
+02-Dec-2025 13:23:47.113 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/ROOT] has finished in [16] ms
+02-Dec-2025 13:23:47.113 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Desplegando el directorio [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/host-manager] de la aplicación web
+02-Dec-2025 13:23:47.135 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/webapps/host-manager] has finished in [22] ms
+02-Dec-2025 13:23:47.138 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+02-Dec-2025 13:23:47.152 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [2316] milliseconds
+02-Dec-2025 13:23:47.248 INFO [http-nio-8080-exec-6] org.apache.catalina.util.LifecycleBase.stop The stop() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/ProyectoComponentesWeb]] after stop() had already been called. The second call will be ignored.
+02-Dec-2025 13:23:47.756 INFO [http-nio-8080-exec-6] org.apache.catalina.startup.HostConfig.undeploy Repliegue (undeploy) de la aplicación web que tiene como trayectoria de contexto [/ProyectoComponentesWeb]
+02-Dec-2025 13:23:47.778 INFO [http-nio-8080-exec-7] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml]
+02-Dec-2025 13:23:47.779 WARNING [http-nio-8080-exec-7] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/ProyectoComponentesWeb] in deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has been ignored
+02-Dec-2025 13:23:48.451 INFO [http-nio-8080-exec-7] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 13:23:48.484 INFO [http-nio-8080-exec-7] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.2.20 ( 20190731-0757 59754ac80c05d61848a08939ddd11a324f2345ac) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 13:23:48.538 INFO [http-nio-8080-exec-7] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 13:23:48.832 INFO [http-nio-8080-exec-7] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 13:23:48.833 SEVERE [http-nio-8080-exec-7] com.sun.faces.config.ConfigureListener.contextInitialized Critical error during deployment: 
+	java.lang.NoSuchMethodError: 'void javax.faces.application.Application.addSearchKeywordResolver(javax.faces.component.search.SearchKeywordResolver)'
+		at org.primefaces.util.Jsf23Helper.addSearchKeywordResolvers(Jsf23Helper.java:38)
+		at org.primefaces.webapp.PostConstructApplicationEventListener.processEvent(PostConstructApplicationEventListener.java:56)
+		at javax.faces.event.SystemEvent.processListener(SystemEvent.java:108)
+		at com.sun.faces.application.ApplicationImpl.processListeners(ApplicationImpl.java:2169)
+		at com.sun.faces.application.ApplicationImpl.invokeListenersFor(ApplicationImpl.java:2142)
+		at com.sun.faces.application.ApplicationImpl.publishEvent(ApplicationImpl.java:294)
+		at com.sun.faces.config.ConfigManager.publishPostConfigEvent(ConfigManager.java:704)
+		at com.sun.faces.config.ConfigureListener.contextInitialized(ConfigureListener.java:270)
+		at org.apache.catalina.core.StandardContext.listenerStart(StandardContext.java:4045)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4489)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:597)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:569)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:601)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:677)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:526)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1650)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.tomcat.util.modeler.BaseModelMBean.invoke(BaseModelMBean.java:249)
+		at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.invoke(DefaultMBeanServerInterceptor.java:814)
+		at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.invoke(JmxMBeanServer.java:802)
+		at org.apache.catalina.manager.ManagerServlet.check(ManagerServlet.java:1468)
+		at org.apache.catalina.manager.ManagerServlet.deploy(ManagerServlet.java:941)
+		at org.apache.catalina.manager.ManagerServlet.doGet(ManagerServlet.java:304)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:529)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.filters.HttpHeaderSecurityFilter.doFilter(HttpHeaderSecurityFilter.java:129)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:596)
+		at org.apache.catalina.valves.RequestFilterValve.process(RequestFilterValve.java:352)
+		at org.apache.catalina.valves.RemoteCIDRValve.invoke(RemoteCIDRValve.java:138)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+02-Dec-2025 13:23:48.834 SEVERE [http-nio-8080-exec-7] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+02-Dec-2025 13:23:48.834 SEVERE [http-nio-8080-exec-7] org.apache.catalina.core.StandardContext.startInternal Falló en arranque del Contexto [/ProyectoComponentesWeb] debido a errores previos
+02-Dec-2025 13:23:48.836 WARNING [http-nio-8080-exec-7] com.sun.faces.config.ConfigureListener.contextDestroyed Unexpected state during contextDestroyed: no ConfigManager instance in current ServletContext but one is expected to exist.
+02-Dec-2025 13:23:48.840 INFO [http-nio-8080-exec-7] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has finished in [1.061] ms
+02-Dec-2025 14:01:29.489 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.reload Falló la recarga del contexto [/ProyectoComponentesWeb]
+02-Dec-2025 14:01:30.276 INFO [Catalina-utility-2] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 14:01:30.308 INFO [Catalina-utility-2] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.2.20 ( 20190731-0757 59754ac80c05d61848a08939ddd11a324f2345ac) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 14:01:30.363 INFO [Catalina-utility-2] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 14:01:30.615 INFO [Catalina-utility-2] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 14:01:30.616 SEVERE [Catalina-utility-2] com.sun.faces.config.ConfigureListener.contextInitialized Critical error during deployment: 
+	java.lang.NoSuchMethodError: 'void javax.faces.application.Application.addSearchKeywordResolver(javax.faces.component.search.SearchKeywordResolver)'
+		at org.primefaces.util.Jsf23Helper.addSearchKeywordResolvers(Jsf23Helper.java:38)
+		at org.primefaces.webapp.PostConstructApplicationEventListener.processEvent(PostConstructApplicationEventListener.java:56)
+		at javax.faces.event.SystemEvent.processListener(SystemEvent.java:108)
+		at com.sun.faces.application.ApplicationImpl.processListeners(ApplicationImpl.java:2169)
+		at com.sun.faces.application.ApplicationImpl.invokeListenersFor(ApplicationImpl.java:2142)
+		at com.sun.faces.application.ApplicationImpl.publishEvent(ApplicationImpl.java:294)
+		at com.sun.faces.config.ConfigManager.publishPostConfigEvent(ConfigManager.java:704)
+		at com.sun.faces.config.ConfigureListener.contextInitialized(ConfigureListener.java:270)
+		at org.apache.catalina.core.StandardContext.listenerStart(StandardContext.java:4045)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4489)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.startup.HostConfig.reload(HostConfig.java:1420)
+		at org.apache.catalina.startup.HostConfig.checkResources(HostConfig.java:1386)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1612)
+		at org.apache.catalina.startup.HostConfig.lifecycleEvent(HostConfig.java:305)
+		at org.apache.catalina.util.LifecycleBase.fireLifecycleEvent(LifecycleBase.java:109)
+		at org.apache.catalina.core.ContainerBase.backgroundProcess(ContainerBase.java:971)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1170)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.processChildren(ContainerBase.java:1174)
+		at org.apache.catalina.core.ContainerBase$ContainerBackgroundProcessor.run(ContainerBase.java:1152)
+		at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:539)
+		at java.base/java.util.concurrent.FutureTask.runAndReset(FutureTask.java:305)
+		at java.base/java.util.concurrent.ScheduledThreadPoolExecutor$ScheduledFutureTask.run(ScheduledThreadPoolExecutor.java:305)
+		at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136)
+		at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+02-Dec-2025 14:01:30.617 SEVERE [Catalina-utility-2] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+02-Dec-2025 14:01:30.617 SEVERE [Catalina-utility-2] org.apache.catalina.core.StandardContext.startInternal Falló en arranque del Contexto [/ProyectoComponentesWeb] debido a errores previos
+02-Dec-2025 14:01:30.618 WARNING [Catalina-utility-2] com.sun.faces.config.ConfigureListener.contextDestroyed Unexpected state during contextDestroyed: no ConfigManager instance in current ServletContext but one is expected to exist.
+02-Dec-2025 14:01:31.183 INFO [http-nio-8080-exec-14] org.apache.catalina.util.LifecycleBase.stop The stop() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/ProyectoComponentesWeb]] after stop() had already been called. The second call will be ignored.
+02-Dec-2025 14:01:31.690 INFO [http-nio-8080-exec-14] org.apache.catalina.startup.HostConfig.undeploy Repliegue (undeploy) de la aplicación web que tiene como trayectoria de contexto [/ProyectoComponentesWeb]
+02-Dec-2025 14:01:31.703 INFO [http-nio-8080-exec-15] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml]
+02-Dec-2025 14:01:31.707 WARNING [http-nio-8080-exec-15] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/ProyectoComponentesWeb] in deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has been ignored
+02-Dec-2025 14:01:32.360 INFO [http-nio-8080-exec-15] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 14:01:32.393 INFO [http-nio-8080-exec-15] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.2.20 ( 20190731-0757 59754ac80c05d61848a08939ddd11a324f2345ac) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 14:01:32.440 INFO [http-nio-8080-exec-15] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 14:01:32.692 INFO [http-nio-8080-exec-15] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 14:01:32.693 SEVERE [http-nio-8080-exec-15] com.sun.faces.config.ConfigureListener.contextInitialized Critical error during deployment: 
+	java.lang.NoSuchMethodError: 'void javax.faces.application.Application.addSearchKeywordResolver(javax.faces.component.search.SearchKeywordResolver)'
+		at org.primefaces.util.Jsf23Helper.addSearchKeywordResolvers(Jsf23Helper.java:38)
+		at org.primefaces.webapp.PostConstructApplicationEventListener.processEvent(PostConstructApplicationEventListener.java:56)
+		at javax.faces.event.SystemEvent.processListener(SystemEvent.java:108)
+		at com.sun.faces.application.ApplicationImpl.processListeners(ApplicationImpl.java:2169)
+		at com.sun.faces.application.ApplicationImpl.invokeListenersFor(ApplicationImpl.java:2142)
+		at com.sun.faces.application.ApplicationImpl.publishEvent(ApplicationImpl.java:294)
+		at com.sun.faces.config.ConfigManager.publishPostConfigEvent(ConfigManager.java:704)
+		at com.sun.faces.config.ConfigureListener.contextInitialized(ConfigureListener.java:270)
+		at org.apache.catalina.core.StandardContext.listenerStart(StandardContext.java:4045)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4489)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:597)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:569)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:601)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:677)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:526)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1650)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.tomcat.util.modeler.BaseModelMBean.invoke(BaseModelMBean.java:249)
+		at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.invoke(DefaultMBeanServerInterceptor.java:814)
+		at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.invoke(JmxMBeanServer.java:802)
+		at org.apache.catalina.manager.ManagerServlet.check(ManagerServlet.java:1468)
+		at org.apache.catalina.manager.ManagerServlet.deploy(ManagerServlet.java:941)
+		at org.apache.catalina.manager.ManagerServlet.doGet(ManagerServlet.java:304)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:529)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.filters.HttpHeaderSecurityFilter.doFilter(HttpHeaderSecurityFilter.java:129)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:596)
+		at org.apache.catalina.valves.RequestFilterValve.process(RequestFilterValve.java:352)
+		at org.apache.catalina.valves.RemoteCIDRValve.invoke(RemoteCIDRValve.java:138)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+02-Dec-2025 14:01:32.694 SEVERE [http-nio-8080-exec-15] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+02-Dec-2025 14:01:32.694 SEVERE [http-nio-8080-exec-15] org.apache.catalina.core.StandardContext.startInternal Falló en arranque del Contexto [/ProyectoComponentesWeb] debido a errores previos
+02-Dec-2025 14:01:32.696 WARNING [http-nio-8080-exec-15] com.sun.faces.config.ConfigureListener.contextDestroyed Unexpected state during contextDestroyed: no ConfigManager instance in current ServletContext but one is expected to exist.
+02-Dec-2025 14:01:32.699 INFO [http-nio-8080-exec-15] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has finished in [996] ms
+02-Dec-2025 14:12:00.845 INFO [http-nio-8080-exec-23] org.apache.catalina.util.LifecycleBase.stop The stop() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/ProyectoComponentesWeb]] after stop() had already been called. The second call will be ignored.
+02-Dec-2025 14:12:01.349 INFO [http-nio-8080-exec-23] org.apache.catalina.startup.HostConfig.undeploy Repliegue (undeploy) de la aplicación web que tiene como trayectoria de contexto [/ProyectoComponentesWeb]
+02-Dec-2025 14:12:01.364 INFO [http-nio-8080-exec-24] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml]
+02-Dec-2025 14:12:01.367 WARNING [http-nio-8080-exec-24] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/ProyectoComponentesWeb] in deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has been ignored
+02-Dec-2025 14:12:02.132 INFO [http-nio-8080-exec-24] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 14:12:02.165 INFO [http-nio-8080-exec-24] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.3.9 ( 20190401-1936 77894020e94a338c9701619b7ef6e9871c5a9079) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 14:12:02.214 INFO [http-nio-8080-exec-24] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 14:12:02.339 SEVERE [http-nio-8080-exec-24] com.sun.faces.config.ConfigureListener.contextInitialized Critical error during deployment: 
+	java.lang.NoClassDefFoundError: javax/enterprise/context/spi/Contextual
+		at java.base/java.lang.Class.forName0(Native Method)
+		at java.base/java.lang.Class.forName(Class.java:467)
+		at com.sun.faces.util.Util.loadClass(Util.java:333)
+		at com.sun.faces.config.processor.ApplicationConfigProcessor.addSystemEventListener(ApplicationConfigProcessor.java:1032)
+		at com.sun.faces.config.processor.ApplicationConfigProcessor.process(ApplicationConfigProcessor.java:370)
+		at com.sun.faces.config.processor.AbstractConfigProcessor.invokeNext(AbstractConfigProcessor.java:155)
+		at com.sun.faces.config.processor.LifecycleConfigProcessor.process(LifecycleConfigProcessor.java:138)
+		at com.sun.faces.config.processor.AbstractConfigProcessor.invokeNext(AbstractConfigProcessor.java:155)
+		at com.sun.faces.config.processor.FactoryConfigProcessor.process(FactoryConfigProcessor.java:246)
+		at com.sun.faces.config.ConfigManager.initialize(ConfigManager.java:443)
+		at com.sun.faces.config.ConfigureListener.contextInitialized(ConfigureListener.java:237)
+		at org.apache.catalina.core.StandardContext.listenerStart(StandardContext.java:4045)
+		at org.apache.catalina.core.StandardContext.startInternal(StandardContext.java:4489)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:164)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:597)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:569)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:601)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:677)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:526)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1650)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.tomcat.util.modeler.BaseModelMBean.invoke(BaseModelMBean.java:249)
+		at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.invoke(DefaultMBeanServerInterceptor.java:814)
+		at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.invoke(JmxMBeanServer.java:802)
+		at org.apache.catalina.manager.ManagerServlet.check(ManagerServlet.java:1468)
+		at org.apache.catalina.manager.ManagerServlet.deploy(ManagerServlet.java:941)
+		at org.apache.catalina.manager.ManagerServlet.doGet(ManagerServlet.java:304)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:529)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.filters.HttpHeaderSecurityFilter.doFilter(HttpHeaderSecurityFilter.java:129)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:596)
+		at org.apache.catalina.valves.RequestFilterValve.process(RequestFilterValve.java:352)
+		at org.apache.catalina.valves.RemoteCIDRValve.invoke(RemoteCIDRValve.java:138)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+	Caused by: java.lang.ClassNotFoundException: javax.enterprise.context.spi.Contextual
+		at org.apache.catalina.loader.WebappClassLoaderBase.loadClass(WebappClassLoaderBase.java:1351)
+		at org.apache.catalina.loader.WebappClassLoaderBase.loadClass(WebappClassLoaderBase.java:1160)
+		... 59 more
+02-Dec-2025 14:12:02.341 SEVERE [http-nio-8080-exec-24] org.apache.catalina.core.StandardContext.startInternal One or more listeners failed to start. Full details will be found in the appropriate container log file
+02-Dec-2025 14:12:02.341 SEVERE [http-nio-8080-exec-24] org.apache.catalina.core.StandardContext.startInternal Falló en arranque del Contexto [/ProyectoComponentesWeb] debido a errores previos
+02-Dec-2025 14:12:02.376 SEVERE [http-nio-8080-exec-24] com.sun.faces.config.ConfigureListener.contextDestroyed Unexpected exception when attempting to tear down the Mojarra runtime
+	java.lang.NullPointerException: Cannot invoke "Object.getClass()" because "obj" is null
+		at java.base/java.lang.reflect.Method.invoke(Method.java:561)
+		at com.sun.faces.el.ELUtils.addEL3_0_Resolvers(ELUtils.java:334)
+		at com.sun.faces.el.ELUtils.buildFacesResolver(ELUtils.java:258)
+		at com.sun.faces.application.ApplicationAssociate.initializeELResolverChains(ApplicationAssociate.java:503)
+		at com.sun.faces.application.ApplicationImpl.performOneTimeELInitialization(ApplicationImpl.java:1405)
+		at com.sun.faces.application.ApplicationImpl.getELResolver(ApplicationImpl.java:529)
+		at com.sun.faces.config.ConfigureListener.contextDestroyed(ConfigureListener.java:367)
+		at org.apache.catalina.core.StandardContext.listenerStop(StandardContext.java:4091)
+		at org.apache.catalina.core.StandardContext.stopInternal(StandardContext.java:4715)
+		at org.apache.catalina.util.LifecycleBase.stop(LifecycleBase.java:235)
+		at org.apache.catalina.util.LifecycleBase.start(LifecycleBase.java:168)
+		at org.apache.catalina.core.ContainerBase.addChildInternal(ContainerBase.java:597)
+		at org.apache.catalina.core.ContainerBase.addChild(ContainerBase.java:569)
+		at org.apache.catalina.core.StandardHost.addChild(StandardHost.java:601)
+		at org.apache.catalina.startup.HostConfig.deployDescriptor(HostConfig.java:677)
+		at org.apache.catalina.startup.HostConfig.deployApps(HostConfig.java:526)
+		at org.apache.catalina.startup.HostConfig.check(HostConfig.java:1650)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+		at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+		at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+		at org.apache.tomcat.util.modeler.BaseModelMBean.invoke(BaseModelMBean.java:249)
+		at java.management/com.sun.jmx.interceptor.DefaultMBeanServerInterceptor.invoke(DefaultMBeanServerInterceptor.java:814)
+		at java.management/com.sun.jmx.mbeanserver.JmxMBeanServer.invoke(JmxMBeanServer.java:802)
+		at org.apache.catalina.manager.ManagerServlet.check(ManagerServlet.java:1468)
+		at org.apache.catalina.manager.ManagerServlet.deploy(ManagerServlet.java:941)
+		at org.apache.catalina.manager.ManagerServlet.doGet(ManagerServlet.java:304)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:529)
+		at javax.servlet.http.HttpServlet.service(HttpServlet.java:623)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.filters.HttpHeaderSecurityFilter.doFilter(HttpHeaderSecurityFilter.java:129)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:596)
+		at org.apache.catalina.valves.RequestFilterValve.process(RequestFilterValve.java:352)
+		at org.apache.catalina.valves.RemoteCIDRValve.invoke(RemoteCIDRValve.java:138)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+02-Dec-2025 14:12:02.381 INFO [http-nio-8080-exec-24] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has finished in [1.017] ms
+02-Dec-2025 14:16:21.652 INFO [Catalina-utility-2] org.apache.catalina.startup.HostConfig.reload Falló la recarga del contexto [/ProyectoComponentesWeb]
+02-Dec-2025 14:16:22.370 INFO [Catalina-utility-2] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 14:16:22.409 INFO [Catalina-utility-2] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.3.9 ( 20190401-1936 77894020e94a338c9701619b7ef6e9871c5a9079) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 14:16:22.463 INFO [Catalina-utility-2] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 14:16:22.732 INFO [Catalina-utility-2] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 14:16:23.743 INFO [http-nio-8080-exec-35] org.apache.catalina.startup.HostConfig.undeploy Repliegue (undeploy) de la aplicación web que tiene como trayectoria de contexto [/ProyectoComponentesWeb]
+02-Dec-2025 14:16:23.758 INFO [http-nio-8080-exec-36] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml]
+02-Dec-2025 14:16:23.758 WARNING [http-nio-8080-exec-36] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/ProyectoComponentesWeb] in deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has been ignored
+02-Dec-2025 14:16:24.407 INFO [http-nio-8080-exec-36] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 14:16:24.435 INFO [http-nio-8080-exec-36] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.3.9 ( 20190401-1936 77894020e94a338c9701619b7ef6e9871c5a9079) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 14:16:24.483 INFO [http-nio-8080-exec-36] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 14:16:24.753 INFO [http-nio-8080-exec-36] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 14:16:24.755 INFO [http-nio-8080-exec-36] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has finished in [998] ms
+02-Dec-2025 14:16:24.759 INFO [http-nio-8080-exec-38] org.apache.catalina.util.LifecycleBase.start The start() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/ProyectoComponentesWeb]] after start() had already been called. The second call will be ignored.
+02-Dec-2025 14:47:16.150 INFO [http-nio-8080-exec-43] org.apache.catalina.core.StandardContext.reload Ha comenzado la recarga de Contexto [/ProyectoComponentesWeb]
+02-Dec-2025 14:47:19.277 INFO [http-nio-8080-exec-43] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 14:47:19.328 INFO [http-nio-8080-exec-43] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.3.9 ( 20190401-1936 77894020e94a338c9701619b7ef6e9871c5a9079) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 14:47:19.716 INFO [http-nio-8080-exec-43] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 14:47:20.286 INFO [http-nio-8080-exec-43] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 14:47:20.297 INFO [http-nio-8080-exec-43] org.apache.catalina.core.StandardContext.reload Se ha completado la recarga de este Contexto
+02-Dec-2025 14:47:20.660 INFO [http-nio-8080-exec-41] org.apache.catalina.core.StandardContext.reload Ha comenzado la recarga de Contexto [/ProyectoComponentesWeb]
+02-Dec-2025 14:47:21.984 INFO [http-nio-8080-exec-41] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 14:47:22.019 INFO [http-nio-8080-exec-41] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.3.9 ( 20190401-1936 77894020e94a338c9701619b7ef6e9871c5a9079) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 14:47:22.201 INFO [http-nio-8080-exec-41] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 14:47:22.847 INFO [http-nio-8080-exec-41] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 14:47:22.851 INFO [http-nio-8080-exec-41] org.apache.catalina.core.StandardContext.reload Se ha completado la recarga de este Contexto
+02-Dec-2025 15:02:39.511 INFO [http-nio-8080-exec-57] org.apache.catalina.core.StandardContext.reload Ha comenzado la recarga de Contexto [/ProyectoComponentesWeb]
+02-Dec-2025 15:02:40.394 INFO [http-nio-8080-exec-57] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 15:02:40.427 INFO [http-nio-8080-exec-57] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.3.9 ( 20190401-1936 77894020e94a338c9701619b7ef6e9871c5a9079) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 15:02:40.473 INFO [http-nio-8080-exec-57] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 15:02:40.739 INFO [http-nio-8080-exec-57] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 15:02:40.740 INFO [http-nio-8080-exec-57] org.apache.catalina.core.StandardContext.reload Se ha completado la recarga de este Contexto
+02-Dec-2025 15:04:41.200 INFO [http-nio-8080-exec-54] org.apache.catalina.core.StandardContext.reload Ha comenzado la recarga de Contexto [/ProyectoComponentesWeb]
+02-Dec-2025 15:04:41.969 INFO [http-nio-8080-exec-54] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 15:04:41.998 INFO [http-nio-8080-exec-54] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.3.9 ( 20190401-1936 77894020e94a338c9701619b7ef6e9871c5a9079) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 15:04:42.051 INFO [http-nio-8080-exec-54] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 15:04:42.305 INFO [http-nio-8080-exec-54] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 15:04:42.307 INFO [http-nio-8080-exec-54] org.apache.catalina.core.StandardContext.reload Se ha completado la recarga de este Contexto
+02-Dec-2025 15:11:07.068 INFO [http-nio-8080-exec-72] org.apache.catalina.startup.HostConfig.undeploy Repliegue (undeploy) de la aplicación web que tiene como trayectoria de contexto [/ProyectoComponentesWeb]
+02-Dec-2025 15:11:13.911 INFO [http-nio-8080-exec-74] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml]
+02-Dec-2025 15:11:13.912 WARNING [http-nio-8080-exec-74] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/ProyectoComponentesWeb] in deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has been ignored
+02-Dec-2025 15:11:14.778 INFO [http-nio-8080-exec-74] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 15:11:14.810 INFO [http-nio-8080-exec-74] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.3.9 ( 20190401-1936 77894020e94a338c9701619b7ef6e9871c5a9079) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 15:11:14.861 INFO [http-nio-8080-exec-74] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 15:11:15.118 INFO [http-nio-8080-exec-74] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 15:11:15.120 INFO [http-nio-8080-exec-74] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has finished in [1.208] ms
+02-Dec-2025 15:11:15.125 INFO [http-nio-8080-exec-75] org.apache.catalina.util.LifecycleBase.start The start() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/ProyectoComponentesWeb]] after start() had already been called. The second call will be ignored.
+02-Dec-2025 15:13:03.255 WARNING [http-nio-8080-exec-81] com.sun.faces.renderkit.html_basic.OutcomeTargetRenderer.getNavigationCase JSF1090: no se ha resuelto el tipo de navegación para el componente j_idt21.
+02-Dec-2025 15:19:47.539 WARNING [http-nio-8080-exec-78] com.sun.faces.renderkit.html_basic.OutcomeTargetRenderer.getNavigationCase JSF1090: no se ha resuelto el tipo de navegación para el componente j_idt35.
+02-Dec-2025 15:23:51.372 WARNING [http-nio-8080-exec-78] com.sun.faces.renderkit.html_basic.OutcomeTargetRenderer.getNavigationCase JSF1090: no se ha resuelto el tipo de navegación para el componente j_idt35.
+02-Dec-2025 15:26:09.115 WARNING [http-nio-8080-exec-77] com.sun.faces.renderkit.html_basic.OutcomeTargetRenderer.getNavigationCase JSF1090: no se ha resuelto el tipo de navegación para el componente j_idt35.
+02-Dec-2025 15:35:56.942 WARNING [http-nio-8080-exec-84] com.sun.faces.renderkit.html_basic.OutcomeTargetRenderer.getNavigationCase JSF1090: no se ha resuelto el tipo de navegación para el componente j_idt35.
+02-Dec-2025 15:41:33.965 WARNING [http-nio-8080-exec-80] com.sun.faces.renderkit.html_basic.OutcomeTargetRenderer.getNavigationCase JSF1090: no se ha resuelto el tipo de navegación para el componente j_idt35.
+02-Dec-2025 15:50:50.355 SEVERE [http-nio-8080-exec-79] com.sun.faces.application.view.FaceletViewHandlingStrategy.handleRenderException Error Rendering View[/registroUsuario.xhtml]
+	javax.faces.FacesException: Could not resolve NavigationCase for outcome: login.xhtml
+		at org.primefaces.renderkit.OutcomeTargetRenderer.getTargetURL(OutcomeTargetRenderer.java:178)
+		at org.primefaces.component.button.ButtonRenderer.buildOnclick(ButtonRenderer.java:108)
+		at org.primefaces.component.button.ButtonRenderer.encodeMarkup(ButtonRenderer.java:66)
+		at org.primefaces.component.button.ButtonRenderer.encodeEnd(ButtonRenderer.java:44)
+		at javax.faces.component.UIComponentBase.encodeEnd(UIComponentBase.java:949)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1912)
+		at javax.faces.render.Renderer.encodeChildren(Renderer.java:176)
+		at javax.faces.component.UIComponentBase.encodeChildren(UIComponentBase.java:918)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1905)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at com.sun.faces.application.view.FaceletViewHandlingStrategy.renderView(FaceletViewHandlingStrategy.java:491)
+		at com.sun.faces.application.view.MultiViewHandler.renderView(MultiViewHandler.java:194)
+		at com.sun.faces.lifecycle.RenderResponsePhase.execute(RenderResponsePhase.java:126)
+		at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:100)
+		at com.sun.faces.lifecycle.LifecycleImpl.render(LifecycleImpl.java:223)
+		at javax.faces.webapp.FacesServlet.service(FacesServlet.java:671)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+02-Dec-2025 15:50:50.365 INFO [http-nio-8080-exec-79] com.sun.faces.context.ExceptionHandlerImpl.throwIt Exception when handling error trying to reset the response.
+	javax.faces.FacesException: Could not resolve NavigationCase for outcome: login.xhtml
+		at org.primefaces.renderkit.OutcomeTargetRenderer.getTargetURL(OutcomeTargetRenderer.java:178)
+		at org.primefaces.component.button.ButtonRenderer.buildOnclick(ButtonRenderer.java:108)
+		at org.primefaces.component.button.ButtonRenderer.encodeMarkup(ButtonRenderer.java:66)
+		at org.primefaces.component.button.ButtonRenderer.encodeEnd(ButtonRenderer.java:44)
+		at javax.faces.component.UIComponentBase.encodeEnd(UIComponentBase.java:949)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1912)
+		at javax.faces.render.Renderer.encodeChildren(Renderer.java:176)
+		at javax.faces.component.UIComponentBase.encodeChildren(UIComponentBase.java:918)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1905)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at com.sun.faces.application.view.FaceletViewHandlingStrategy.renderView(FaceletViewHandlingStrategy.java:491)
+		at com.sun.faces.application.view.MultiViewHandler.renderView(MultiViewHandler.java:194)
+		at com.sun.faces.lifecycle.RenderResponsePhase.execute(RenderResponsePhase.java:126)
+		at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:100)
+		at com.sun.faces.lifecycle.LifecycleImpl.render(LifecycleImpl.java:223)
+		at javax.faces.webapp.FacesServlet.service(FacesServlet.java:671)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+02-Dec-2025 15:50:50.366 WARNING [http-nio-8080-exec-79] com.sun.faces.renderkit.RenderKitUtils.renderHtmlErrorPage JSF1087: no se puede generar la página de error de Facelets dado que la respuesta ya se ha confirmado.
+02-Dec-2025 15:50:50.366 SEVERE [http-nio-8080-exec-79] com.sun.faces.renderkit.RenderKitUtils.renderHtmlErrorPage javax.faces.FacesException: Could not resolve NavigationCase for outcome: login.xhtml
+	javax.faces.FacesException: Could not resolve NavigationCase for outcome: login.xhtml
+		at com.sun.faces.context.ExceptionHandlerImpl.handle(ExceptionHandlerImpl.java:145)
+		at javax.faces.context.ExceptionHandlerWrapper.handle(ExceptionHandlerWrapper.java:117)
+		at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:118)
+		at com.sun.faces.lifecycle.LifecycleImpl.render(LifecycleImpl.java:223)
+		at javax.faces.webapp.FacesServlet.service(FacesServlet.java:671)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+	Caused by: javax.faces.FacesException: Could not resolve NavigationCase for outcome: login.xhtml
+		at org.primefaces.renderkit.OutcomeTargetRenderer.getTargetURL(OutcomeTargetRenderer.java:178)
+		at org.primefaces.component.button.ButtonRenderer.buildOnclick(ButtonRenderer.java:108)
+		at org.primefaces.component.button.ButtonRenderer.encodeMarkup(ButtonRenderer.java:66)
+		at org.primefaces.component.button.ButtonRenderer.encodeEnd(ButtonRenderer.java:44)
+		at javax.faces.component.UIComponentBase.encodeEnd(UIComponentBase.java:949)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1912)
+		at javax.faces.render.Renderer.encodeChildren(Renderer.java:176)
+		at javax.faces.component.UIComponentBase.encodeChildren(UIComponentBase.java:918)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1905)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at com.sun.faces.application.view.FaceletViewHandlingStrategy.renderView(FaceletViewHandlingStrategy.java:491)
+		at com.sun.faces.application.view.MultiViewHandler.renderView(MultiViewHandler.java:194)
+		at com.sun.faces.lifecycle.RenderResponsePhase.execute(RenderResponsePhase.java:126)
+		at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:100)
+		... 24 more
+02-Dec-2025 15:50:50.367 1100 [http-nio-8080-exec-79] com.sun.faces.context.ExceptionHandlerImpl.log JSF1073: se ha interceptado javax.faces.FacesException durante el procesamiento de RENDER_RESPONSE 6 : UIComponent-ClientId=, Mensaje=Could not resolve NavigationCase for outcome: login.xhtml
+02-Dec-2025 15:50:50.367 1100 [http-nio-8080-exec-79] com.sun.faces.context.ExceptionHandlerImpl.log Could not resolve NavigationCase for outcome: login.xhtml
+	javax.faces.FacesException: Could not resolve NavigationCase for outcome: login.xhtml
+		at org.primefaces.renderkit.OutcomeTargetRenderer.getTargetURL(OutcomeTargetRenderer.java:178)
+		at org.primefaces.component.button.ButtonRenderer.buildOnclick(ButtonRenderer.java:108)
+		at org.primefaces.component.button.ButtonRenderer.encodeMarkup(ButtonRenderer.java:66)
+		at org.primefaces.component.button.ButtonRenderer.encodeEnd(ButtonRenderer.java:44)
+		at javax.faces.component.UIComponentBase.encodeEnd(UIComponentBase.java:949)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1912)
+		at javax.faces.render.Renderer.encodeChildren(Renderer.java:176)
+		at javax.faces.component.UIComponentBase.encodeChildren(UIComponentBase.java:918)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1905)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at com.sun.faces.application.view.FaceletViewHandlingStrategy.renderView(FaceletViewHandlingStrategy.java:491)
+		at com.sun.faces.application.view.MultiViewHandler.renderView(MultiViewHandler.java:194)
+		at com.sun.faces.lifecycle.RenderResponsePhase.execute(RenderResponsePhase.java:126)
+		at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:100)
+		at com.sun.faces.lifecycle.LifecycleImpl.render(LifecycleImpl.java:223)
+		at javax.faces.webapp.FacesServlet.service(FacesServlet.java:671)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+02-Dec-2025 15:55:42.046 SEVERE [http-nio-8080-exec-79] com.sun.faces.application.view.FaceletViewHandlingStrategy.handleRenderException Error Rendering View[/registroUsuario.xhtml]
+	javax.faces.FacesException: Could not resolve NavigationCase for outcome: login
+		at org.primefaces.renderkit.OutcomeTargetRenderer.getTargetURL(OutcomeTargetRenderer.java:178)
+		at org.primefaces.component.button.ButtonRenderer.buildOnclick(ButtonRenderer.java:108)
+		at org.primefaces.component.button.ButtonRenderer.encodeMarkup(ButtonRenderer.java:66)
+		at org.primefaces.component.button.ButtonRenderer.encodeEnd(ButtonRenderer.java:44)
+		at javax.faces.component.UIComponentBase.encodeEnd(UIComponentBase.java:949)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1912)
+		at javax.faces.render.Renderer.encodeChildren(Renderer.java:176)
+		at javax.faces.component.UIComponentBase.encodeChildren(UIComponentBase.java:918)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1905)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at com.sun.faces.application.view.FaceletViewHandlingStrategy.renderView(FaceletViewHandlingStrategy.java:491)
+		at com.sun.faces.application.view.MultiViewHandler.renderView(MultiViewHandler.java:194)
+		at com.sun.faces.lifecycle.RenderResponsePhase.execute(RenderResponsePhase.java:126)
+		at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:100)
+		at com.sun.faces.lifecycle.LifecycleImpl.render(LifecycleImpl.java:223)
+		at javax.faces.webapp.FacesServlet.service(FacesServlet.java:671)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+02-Dec-2025 15:55:42.048 INFO [http-nio-8080-exec-79] com.sun.faces.context.ExceptionHandlerImpl.throwIt Exception when handling error trying to reset the response.
+	javax.faces.FacesException: Could not resolve NavigationCase for outcome: login
+		at org.primefaces.renderkit.OutcomeTargetRenderer.getTargetURL(OutcomeTargetRenderer.java:178)
+		at org.primefaces.component.button.ButtonRenderer.buildOnclick(ButtonRenderer.java:108)
+		at org.primefaces.component.button.ButtonRenderer.encodeMarkup(ButtonRenderer.java:66)
+		at org.primefaces.component.button.ButtonRenderer.encodeEnd(ButtonRenderer.java:44)
+		at javax.faces.component.UIComponentBase.encodeEnd(UIComponentBase.java:949)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1912)
+		at javax.faces.render.Renderer.encodeChildren(Renderer.java:176)
+		at javax.faces.component.UIComponentBase.encodeChildren(UIComponentBase.java:918)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1905)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at com.sun.faces.application.view.FaceletViewHandlingStrategy.renderView(FaceletViewHandlingStrategy.java:491)
+		at com.sun.faces.application.view.MultiViewHandler.renderView(MultiViewHandler.java:194)
+		at com.sun.faces.lifecycle.RenderResponsePhase.execute(RenderResponsePhase.java:126)
+		at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:100)
+		at com.sun.faces.lifecycle.LifecycleImpl.render(LifecycleImpl.java:223)
+		at javax.faces.webapp.FacesServlet.service(FacesServlet.java:671)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+02-Dec-2025 15:55:42.048 WARNING [http-nio-8080-exec-79] com.sun.faces.renderkit.RenderKitUtils.renderHtmlErrorPage JSF1087: no se puede generar la página de error de Facelets dado que la respuesta ya se ha confirmado.
+02-Dec-2025 15:55:42.048 SEVERE [http-nio-8080-exec-79] com.sun.faces.renderkit.RenderKitUtils.renderHtmlErrorPage javax.faces.FacesException: Could not resolve NavigationCase for outcome: login
+	javax.faces.FacesException: Could not resolve NavigationCase for outcome: login
+		at com.sun.faces.context.ExceptionHandlerImpl.handle(ExceptionHandlerImpl.java:145)
+		at javax.faces.context.ExceptionHandlerWrapper.handle(ExceptionHandlerWrapper.java:117)
+		at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:118)
+		at com.sun.faces.lifecycle.LifecycleImpl.render(LifecycleImpl.java:223)
+		at javax.faces.webapp.FacesServlet.service(FacesServlet.java:671)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+	Caused by: javax.faces.FacesException: Could not resolve NavigationCase for outcome: login
+		at org.primefaces.renderkit.OutcomeTargetRenderer.getTargetURL(OutcomeTargetRenderer.java:178)
+		at org.primefaces.component.button.ButtonRenderer.buildOnclick(ButtonRenderer.java:108)
+		at org.primefaces.component.button.ButtonRenderer.encodeMarkup(ButtonRenderer.java:66)
+		at org.primefaces.component.button.ButtonRenderer.encodeEnd(ButtonRenderer.java:44)
+		at javax.faces.component.UIComponentBase.encodeEnd(UIComponentBase.java:949)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1912)
+		at javax.faces.render.Renderer.encodeChildren(Renderer.java:176)
+		at javax.faces.component.UIComponentBase.encodeChildren(UIComponentBase.java:918)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1905)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at com.sun.faces.application.view.FaceletViewHandlingStrategy.renderView(FaceletViewHandlingStrategy.java:491)
+		at com.sun.faces.application.view.MultiViewHandler.renderView(MultiViewHandler.java:194)
+		at com.sun.faces.lifecycle.RenderResponsePhase.execute(RenderResponsePhase.java:126)
+		at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:100)
+		... 24 more
+02-Dec-2025 15:55:42.049 1100 [http-nio-8080-exec-79] com.sun.faces.context.ExceptionHandlerImpl.log JSF1073: se ha interceptado javax.faces.FacesException durante el procesamiento de RENDER_RESPONSE 6 : UIComponent-ClientId=, Mensaje=Could not resolve NavigationCase for outcome: login
+02-Dec-2025 15:55:42.050 1100 [http-nio-8080-exec-79] com.sun.faces.context.ExceptionHandlerImpl.log Could not resolve NavigationCase for outcome: login
+	javax.faces.FacesException: Could not resolve NavigationCase for outcome: login
+		at org.primefaces.renderkit.OutcomeTargetRenderer.getTargetURL(OutcomeTargetRenderer.java:178)
+		at org.primefaces.component.button.ButtonRenderer.buildOnclick(ButtonRenderer.java:108)
+		at org.primefaces.component.button.ButtonRenderer.encodeMarkup(ButtonRenderer.java:66)
+		at org.primefaces.component.button.ButtonRenderer.encodeEnd(ButtonRenderer.java:44)
+		at javax.faces.component.UIComponentBase.encodeEnd(UIComponentBase.java:949)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1912)
+		at javax.faces.render.Renderer.encodeChildren(Renderer.java:176)
+		at javax.faces.component.UIComponentBase.encodeChildren(UIComponentBase.java:918)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1905)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at javax.faces.component.UIComponent.encodeAll(UIComponent.java:1908)
+		at com.sun.faces.application.view.FaceletViewHandlingStrategy.renderView(FaceletViewHandlingStrategy.java:491)
+		at com.sun.faces.application.view.MultiViewHandler.renderView(MultiViewHandler.java:194)
+		at com.sun.faces.lifecycle.RenderResponsePhase.execute(RenderResponsePhase.java:126)
+		at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:100)
+		at com.sun.faces.lifecycle.LifecycleImpl.render(LifecycleImpl.java:223)
+		at javax.faces.webapp.FacesServlet.service(FacesServlet.java:671)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+		at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+		at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+		at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+		at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+		at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+		at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+		at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+		at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+		at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+		at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+		at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+		at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+		at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+		at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+		at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+		at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+		at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+		at java.base/java.lang.Thread.run(Thread.java:842)
+02-Dec-2025 18:23:26.809 SEVERE [http-nio-8080-exec-83] com.sun.faces.context.AjaxExceptionHandlerImpl.handlePartialResponseError javax.faces.application.ViewExpiredException: viewId:/registroUsuario.xhtml - No se pudo restablecer la vista /registroUsuario.xhtml.
+	at com.sun.faces.lifecycle.RestoreViewPhase.execute(RestoreViewPhase.java:218)
+	at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:100)
+	at com.sun.faces.lifecycle.RestoreViewPhase.doPhase(RestoreViewPhase.java:133)
+	at com.sun.faces.lifecycle.LifecycleImpl.execute(LifecycleImpl.java:201)
+	at javax.faces.webapp.FacesServlet.service(FacesServlet.java:670)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+02-Dec-2025 18:23:38.013 SEVERE [http-nio-8080-exec-80] com.sun.faces.context.AjaxExceptionHandlerImpl.handlePartialResponseError javax.faces.application.ViewExpiredException: viewId:/registroUsuario.xhtml - No se pudo restablecer la vista /registroUsuario.xhtml.
+	at com.sun.faces.lifecycle.RestoreViewPhase.execute(RestoreViewPhase.java:218)
+	at com.sun.faces.lifecycle.Phase.doPhase(Phase.java:100)
+	at com.sun.faces.lifecycle.RestoreViewPhase.doPhase(RestoreViewPhase.java:133)
+	at com.sun.faces.lifecycle.LifecycleImpl.execute(LifecycleImpl.java:201)
+	at javax.faces.webapp.FacesServlet.service(FacesServlet.java:670)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:197)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51)
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:166)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:142)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:166)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:88)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:481)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:127)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.valves.AbstractAccessLogValve.invoke(AbstractAccessLogValve.java:643)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:935)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1831)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:973)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:491)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+
+02-Dec-2025 22:52:16.469 INFO [http-nio-8080-exec-82] org.apache.catalina.core.StandardContext.reload Ha comenzado la recarga de Contexto [/ProyectoComponentesWeb]
+02-Dec-2025 22:52:18.198 INFO [http-nio-8080-exec-82] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 22:52:18.234 INFO [http-nio-8080-exec-82] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.3.9 ( 20190401-1936 77894020e94a338c9701619b7ef6e9871c5a9079) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 22:52:18.289 INFO [http-nio-8080-exec-82] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 22:52:18.565 INFO [http-nio-8080-exec-82] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 22:52:18.567 INFO [http-nio-8080-exec-82] org.apache.catalina.core.StandardContext.reload Se ha completado la recarga de este Contexto
+02-Dec-2025 23:06:11.029 INFO [http-nio-8080-exec-90] org.apache.catalina.core.StandardContext.reload Ha comenzado la recarga de Contexto [/ProyectoComponentesWeb]
+02-Dec-2025 23:06:11.897 INFO [http-nio-8080-exec-90] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 23:06:11.927 INFO [http-nio-8080-exec-90] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.3.9 ( 20190401-1936 77894020e94a338c9701619b7ef6e9871c5a9079) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 23:06:11.993 INFO [http-nio-8080-exec-90] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 23:06:12.246 INFO [http-nio-8080-exec-90] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 23:06:12.248 INFO [http-nio-8080-exec-90] org.apache.catalina.core.StandardContext.reload Se ha completado la recarga de este Contexto
+02-Dec-2025 23:09:05.617 INFO [http-nio-8080-exec-89] org.apache.catalina.core.StandardContext.reload Ha comenzado la recarga de Contexto [/ProyectoComponentesWeb]
+02-Dec-2025 23:09:07.344 INFO [http-nio-8080-exec-89] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 23:09:07.421 INFO [http-nio-8080-exec-89] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.3.9 ( 20190401-1936 77894020e94a338c9701619b7ef6e9871c5a9079) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 23:09:07.497 INFO [http-nio-8080-exec-89] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 23:09:07.801 INFO [http-nio-8080-exec-89] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 23:09:07.803 INFO [http-nio-8080-exec-89] org.apache.catalina.core.StandardContext.reload Se ha completado la recarga de este Contexto
+02-Dec-2025 23:09:08.137 INFO [http-nio-8080-exec-101] org.apache.catalina.core.StandardContext.reload Ha comenzado la recarga de Contexto [/ProyectoComponentesWeb]
+02-Dec-2025 23:09:10.022 INFO [http-nio-8080-exec-101] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 23:09:10.055 INFO [http-nio-8080-exec-101] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.3.9 ( 20190401-1936 77894020e94a338c9701619b7ef6e9871c5a9079) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 23:09:10.101 INFO [http-nio-8080-exec-101] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 23:09:10.395 INFO [http-nio-8080-exec-101] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 23:09:10.397 INFO [http-nio-8080-exec-101] org.apache.catalina.core.StandardContext.reload Se ha completado la recarga de este Contexto
+02-Dec-2025 23:09:35.945 INFO [http-nio-8080-exec-97] org.apache.catalina.startup.HostConfig.undeploy Repliegue (undeploy) de la aplicación web que tiene como trayectoria de contexto [/ProyectoComponentesWeb]
+02-Dec-2025 23:10:01.190 INFO [http-nio-8080-exec-97] org.apache.catalina.startup.HostConfig.deployDescriptor Desplieque del descriptor de configuración [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml]
+02-Dec-2025 23:10:01.193 WARNING [http-nio-8080-exec-97] org.apache.catalina.startup.HostConfig.deployDescriptor The path attribute with value [/ProyectoComponentesWeb] in deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has been ignored
+02-Dec-2025 23:10:01.902 INFO [http-nio-8080-exec-97] org.apache.jasper.servlet.TldScanner.scanJars Al menos un JAR, que se ha explorado buscando TLDs, aún no contenía TLDs. Activar historial de depuración para este historiador para una completa lista de los JARs que fueron explorados y de los que nos se halló TLDs. Saltarse JARs no necesarios durante la exploración puede dar lugar a una mejora de tiempo significativa en el arranque y compilación de JSP .
+02-Dec-2025 23:10:01.934 INFO [http-nio-8080-exec-97] com.sun.faces.config.ConfigureListener.contextInitialized Inicializando Mojarra 2.3.9 ( 20190401-1936 77894020e94a338c9701619b7ef6e9871c5a9079) para el contexto '/ProyectoComponentesWeb'
+02-Dec-2025 23:10:01.981 INFO [http-nio-8080-exec-97] com.sun.faces.spi.InjectionProviderFactory.createInstance JSF1048: hay presentes anotaciones PostConstruct/PreDestroy.  Los métodos de beans administrados marcados con estas anotaciones procesarán dichas anotaciones.
+02-Dec-2025 23:10:02.256 INFO [http-nio-8080-exec-97] org.primefaces.webapp.PostConstructApplicationEventListener.processEvent Running on PrimeFaces 8.0
+02-Dec-2025 23:10:02.258 INFO [http-nio-8080-exec-97] org.apache.catalina.startup.HostConfig.deployDescriptor Deployment of deployment descriptor [/Users/reyvn/Desktop/Proyecto_Componentes/apache-tomcat-9.0.112/conf/Catalina/localhost/ProyectoComponentesWeb.xml] has finished in [1.068] ms
+02-Dec-2025 23:10:02.264 INFO [http-nio-8080-exec-106] org.apache.catalina.util.LifecycleBase.start The start() method was called on component [StandardEngine[Catalina].StandardHost[localhost].StandardContext[/ProyectoComponentesWeb]] after start() had already been called. The second call will be ignored.

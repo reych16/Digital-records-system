@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:p="http://primefaces.org/ui"
+      xmlns:f="http://xmlns.jcp.org/jsf/core">
+
+<h:head>
+    <title>Administrar Usuarios</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <h:outputStylesheet library="css" name="styles.css" />
+    <h:outputStylesheet library="primefaces" name="primeicons/primeicons.css" />
+</h:head>
+
+<h:body styleClass="login-page">
+
+    <div class="contenedor-expedientes">
+        <h:form id="userForm">
+
+            <!-- Navbar bonita -->
+          <div class="exp-navbar-right">
+
+    <p:button value="Regresar"
+              outcome="mostrarExpedientes"
+              icon="pi pi-arrow-left"
+              styleClass="nav-btn nav-btn-secondary" />
+
+    <p:button value="Administración de Roles"
+              outcome="rolUsuario"
+              icon="pi pi-users"
+              styleClass="nav-btn nav-btn-primary" />
+
+    <p:commandButton value="Recargar"
+                     action="#{loginController.cargarUsuarios}"
+                     update="userForm:dtUsuarios userForm:msgs"
+                     process="@this"
+                     icon="pi pi-refresh"
+                     styleClass="nav-btn nav-btn-primary" />
+
+</div>
+
+
+            <p:growl id="msgs" showDetail="true" />
+
+            <!-- Tabla -->
+            <p:dataTable id="dtUsuarios"
+                         value="#{loginController.listaUsuarioTO}"
+                         var="u"
+                         paginator="true"
+                         rows="10"
+                         rowsPerPageTemplate="5,10,20,{ShowAll|'All'}"
+                         paginatorPosition="both"
+                         emptyMessage="No hay usuarios para mostrar."
+                         styleClass="pretty-table wide-table">
+
+                <p:column headerText="Cédula"
+                          sortBy="#{u.cedula}"
+                          filterBy="#{u.cedula}"
+                          filterMatchMode="contains">
+                    <h:outputText value="#{u.cedula}" />
+                </p:column>
+
+                <p:column headerText="Activo"
+                          sortBy="#{u.active}"
+                          filterBy="#{u.active}"
+                          filterMatchMode="exact"
+                          style="width:180px; text-align:center;">
+
+                    <!-- Switch -->
+                    <p:inputSwitch value="#{u.active}">
+                        <p:ajax listener="#{loginController.cambiarEstadoUsuario(u)}"
+                                update="userForm:msgs"
+                                process="@this" />
+                    </p:inputSwitch>
+
+                </p:column>
+
+            </p:dataTable>
+
+        </h:form>
+    </div>
+
+</h:body>
+</html>

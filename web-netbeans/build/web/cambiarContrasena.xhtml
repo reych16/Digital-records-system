@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html"
+      xmlns:f="http://xmlns.jcp.org/jsf/core"
+      xmlns:p="http://primefaces.org/ui">
+
+    <h:head>
+        <meta charset="UTF-8" />
+        <title>Cambiar contraseña</title>
+
+        <style>
+            body {
+                margin: 0;
+                font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+                background: #f3f4f6;
+            }
+
+            /* Fondo con blur */
+            body::before{
+                content:"";
+                position: fixed;
+                inset: 0;
+                background-image: url("#{resource['img/Basilica.jpg']}");
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                filter: blur(6px);
+                transform: scale(1.05);
+                z-index: -2;
+            }
+
+            /* Capa para “oscurecer” un poquito y que el card destaque */
+            body::after{
+                content:"";
+                position: fixed;
+                inset: 0;
+                background: rgba(0,0,0,0.20);
+                z-index: -1;
+            }
+
+            .wrap {
+                min-height: 100vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 20px;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 520px;
+                background: rgba(255,255,255,0.85);
+                border-radius: 18px;
+                padding: 28px;
+                box-shadow: 0 18px 45px rgba(15, 23, 42, 0.18);
+                border-top: 5px solid #c89b3c;
+            }
+
+            .title {
+                margin: 0 0 6px;
+                font-size: 26px;
+                font-weight: 800;
+                color: #1f2933;
+                text-align: center;
+            }
+
+            .subtitle {
+                margin: 0 0 22px;
+                font-size: 14px;
+                color: #6b7280;
+                text-align: center;
+            }
+
+            .field {
+                margin-bottom: 16px;
+            }
+
+            .label {
+                display: block;
+                margin-bottom: 6px;
+                font-size: 13px;
+                font-weight: 700;
+                color: #4b5563;
+            }
+
+            /* Botón más pequeño + texto más visible */
+            .btn.ui-button {
+                width: 70% !important;          /* más pequeño */
+                display: block !important;
+                margin: 0 auto !important;
+                border-radius: 40px;
+                background: #1f3b57 !important;
+                border: none !important;
+                padding: 0.75rem 1rem !important;
+                font-weight: 700 !important;
+            }
+
+            .btn.ui-button .ui-button-text{
+                color: #ffffff !important;      /* letras blancas */
+            }
+
+            .link {
+                display: block;
+                text-align: center;
+                margin-top: 14px;
+                font-weight: 700;
+                color: #c89b3c;
+                text-decoration: none;
+            }
+        </style>
+    </h:head>
+
+    <h:body>
+        <div class="wrap">
+            <div class="card">
+
+                <h2 class="title">Cambiar contraseña</h2>
+                <p class="subtitle">
+                    Ingresa tu contraseña actual y elige una nueva.
+                </p>
+
+                <h:form id="formCambiar">
+
+                    <p:messages id="msg" showDetail="true" closable="true" />
+
+                    <!-- CONTRASEÑA ACTUAL -->
+                    <div class="field">
+                        <label class="label" for="actual">Contraseña actual</label>
+                        <p:password id="actual"
+                                    value="#{passwordController.contrasenaActual}"
+                                    required="true"
+                                    feedback="false"
+                                    requiredMessage="La contraseña actual es obligatoria."
+                                    style="width:100%;" />
+                    </div>
+
+                    <!-- NUEVA CONTRASEÑA -->
+                    <div class="field">
+                        <label class="label" for="nueva">Nueva contraseña</label>
+                        <p:password id="nueva"
+                                    value="#{passwordController.nuevaContrasena}"
+                                    required="true"
+                                    feedback="false"
+                                    requiredMessage="La nueva contraseña es obligatoria."
+                                    style="width:100%;">
+                            <f:validateRegex
+                                pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{8,12}$" />
+                        </p:password>
+                    </div>
+
+                    <!-- CONFIRMAR -->
+                    <div class="field">
+                        <label class="label" for="conf">Confirmar contraseña</label>
+                        <p:password id="conf"
+                                    value="#{passwordController.confirmarContrasena}"
+                                    required="true"
+                                    feedback="false"
+                                    requiredMessage="La confirmación es obligatoria."
+                                    style="width:100%;" />
+                    </div>
+
+                    <!-- BOTÓN -->
+                    <p:commandButton value="Guardar cambios"
+                                     action="#{passwordController.cambiarContrasena}"
+                                     update="msg"
+                                     ajax="false"
+                                     icon="pi pi-save"
+                                     styleClass="btn" />
+
+                    <!-- VOLVER -->
+                   <p:commandLink value="Regresar"
+                               action="/mostrarExpedientes?faces-redirect=true"
+                               ajax="false"
+                               immediate="true"
+                               process="@this"
+                               styleClass="link" />
+                </h:form>
+            </div>
+        </div>
+    </h:body>
+</html>
